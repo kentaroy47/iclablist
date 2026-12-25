@@ -1,0 +1,6375 @@
+[
+  {
+    "id": "E001",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I001",
+    "unit": "L001",
+    "researchers": [
+      "R001"
+    ],
+    "url": "http://www.ist.aichi-pu.ac.jp/lab/ssk/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E002",
+    "section": "other",
+    "visible": true,
+    "institution": "I002",
+    "unit": "L002",
+    "researchers": [
+      "R002"
+    ],
+    "url": "https://www.ait.ac.jp/examinee/laboratory/electrical/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E003",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I003",
+    "unit": "L003",
+    "researchers": [
+      "R003"
+    ],
+    "url": "https://u-aizu.ac.jp/~daisuke/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E004",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I003",
+    "unit": "L004",
+    "researchers": [
+      "R004"
+    ],
+    "url": "https://u-aizu.ac.jp/~kohira/",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E005",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I003",
+    "unit": "L005",
+    "researchers": [
+      "R005"
+    ],
+    "url": "https://u-aizu.ac.jp/~ytomioka/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E006",
+    "section": "other",
+    "visible": true,
+    "institution": "I003",
+    "unit": null,
+    "researchers": [
+      "R006"
+    ],
+    "url": "https://u-aizu.ac.jp/research/faculty/detail?cd=90030",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E007",
+    "section": "other",
+    "visible": true,
+    "institution": "I003",
+    "unit": null,
+    "researchers": [
+      "R007"
+    ],
+    "url": "https://u-aizu.ac.jp/research/faculty/detail?cd=90145",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E008",
+    "section": "other",
+    "visible": true,
+    "institution": "I003",
+    "unit": null,
+    "researchers": [
+      "R008"
+    ],
+    "url": "https://u-aizu.ac.jp/research/faculty/detail?cd=90029",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E009",
+    "section": "other",
+    "visible": true,
+    "institution": "I003",
+    "unit": null,
+    "researchers": [
+      "R009"
+    ],
+    "url": "https://u-aizu.ac.jp/research/faculty/detail?cd=90142",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E010",
+    "section": "other",
+    "visible": true,
+    "institution": "I003",
+    "unit": null,
+    "researchers": [
+      "R010"
+    ],
+    "url": "https://u-aizu.ac.jp/research/faculty/detail?cd=90036",
+    "tags": [
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E011",
+    "section": "other",
+    "visible": true,
+    "institution": "I003",
+    "unit": null,
+    "researchers": [
+      "R011"
+    ],
+    "url": "https://u-aizu.ac.jp/research/faculty/detail?cd=90035",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E012",
+    "section": "other",
+    "visible": true,
+    "institution": "I003",
+    "unit": null,
+    "researchers": [
+      "R012"
+    ],
+    "url": "https://u-aizu.ac.jp/research/faculty/detail?cd=90045",
+    "tags": [
+      "ai_arch",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E013",
+    "section": "other",
+    "visible": true,
+    "institution": "I003",
+    "unit": null,
+    "researchers": [
+      "R013"
+    ],
+    "url": "https://u-aizu.ac.jp/research/faculty/detail?cd=90137",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E014",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I004",
+    "unit": "L006",
+    "researchers": [
+      "R014"
+    ],
+    "url": "https://www.ee.aoyama.ac.jp/yokoshiki-lab/",
+    "tags": [
+      "analog",
+      "rf",
+      "power",
+      "digital"
+    ]
+  },
+  {
+    "id": "E015",
+    "section": "other",
+    "visible": true,
+    "institution": "I005",
+    "unit": "L007",
+    "researchers": [
+      "R015",
+      "R016",
+      "R017",
+      "R018"
+    ],
+    "url": "https://www.akita-pu.ac.jp/system/im/sites/labs/material/",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E016",
+    "section": "other",
+    "visible": true,
+    "institution": "I006",
+    "unit": null,
+    "researchers": [
+      "R019"
+    ],
+    "url": "https://akitauinfo.akita-u.ac.jp/html/45_ja.html",
+    "tags": [
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E017",
+    "section": "other",
+    "visible": true,
+    "institution": "I007",
+    "unit": null,
+    "researchers": [
+      "R020"
+    ],
+    "url": "https://researchers.ibaraki.ac.jp/search/detail.html?systemId=071ed30b66acb689&lang=ja&st=researcher",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E018",
+    "section": "other",
+    "visible": true,
+    "institution": "I007",
+    "unit": null,
+    "researchers": [
+      "R021"
+    ],
+    "url": "https://researchers.ibaraki.ac.jp/search/detail.html?systemId=6a907a523c42c963&lang=ja&st=researcher",
+    "tags": [
+      "digital",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E019",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I008",
+    "unit": "L008",
+    "researchers": [
+      "R022"
+    ],
+    "url": "https://www.kono.cis.iwate-u.ac.jp/index-h.html",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E020",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I008",
+    "unit": "L009",
+    "researchers": [
+      "R023"
+    ],
+    "url": "https://sites.google.com/view/tan-lab/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E021",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I009",
+    "unit": "L010",
+    "researchers": [
+      "R024",
+      "R025"
+    ],
+    "url": "http://www.is.utsunomiya-u.ac.jp/pearlab/ja/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E022",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I009",
+    "unit": "L011",
+    "researchers": [
+      "R026",
+      "R027"
+    ],
+    "url": "https://mmw.ee.utsunomiya-u.ac.jp/",
+    "tags": [
+      "rf"
+    ]
+  },
+  {
+    "id": "E023",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I010",
+    "unit": "L012",
+    "researchers": [
+      "R028"
+    ],
+    "url": "https://dpc.cs.ehime-u.ac.jp/",
+    "tags": [
+      "eda",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E024",
+    "section": "other",
+    "visible": true,
+    "institution": "I010",
+    "unit": "L013",
+    "researchers": [
+      "R029",
+      "R030"
+    ],
+    "url": "https://www.cs.ehime-u.ac.jp/%e7%a0%94%e7%a9%b6%e5%ae%a4%e4%b8%80%e8%a6%a7/%e7%a0%94%e7%a9%b6%e7%b4%b9%e4%bb%8b-%e9%ab%98%e6%a9%8b%e7%8e%8b/",
+    "tags": [
+      "eda",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E025",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I011",
+    "unit": "L014",
+    "researchers": [
+      "R031",
+      "R032"
+    ],
+    "url": "https://gds.csis.oita-u.ac.jp/",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E026",
+    "section": "other",
+    "visible": true,
+    "institution": "I012",
+    "unit": null,
+    "researchers": [
+      "R033"
+    ],
+    "url": "https://www.ogu.ac.jp/faculty/teacher/info/numa_masahiro.html",
+    "tags": [
+      "ai_arch",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E027",
+    "section": "other",
+    "visible": true,
+    "institution": "I012",
+    "unit": null,
+    "researchers": [
+      "R034"
+    ],
+    "url": "https://www.ogu.ac.jp/faculty/teacher/info/terai.html",
+    "tags": [
+      "eda"
+    ]
+  },
+  {
+    "id": "E028",
+    "section": "other",
+    "visible": true,
+    "institution": "I012",
+    "unit": null,
+    "researchers": [
+      "R035"
+    ],
+    "url": "https://www.ogu.ac.jp/faculty/teacher/info/toyonaga.html",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E029",
+    "section": "other",
+    "visible": true,
+    "institution": "I012",
+    "unit": null,
+    "researchers": [
+      "R036"
+    ],
+    "url": "https://www.ogu.ac.jp/faculty/teacher/info/makino.html",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E030",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I013",
+    "unit": "L015",
+    "researchers": [
+      "R037"
+    ],
+    "url": "https://www.oit.ac.jp/labs/eng/ees/yoshimura/",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E031",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I013",
+    "unit": "L016",
+    "researchers": [
+      "R038"
+    ],
+    "url": "https://www.oit.ac.jp/labs/eng/ees/kaneshiro/",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E032",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I013",
+    "unit": "L017",
+    "researchers": [
+      "R039"
+    ],
+    "url": "https://neuro-inspired.org/",
+    "tags": [
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E033",
+    "section": "other",
+    "visible": true,
+    "institution": "I013",
+    "unit": "L018",
+    "researchers": [
+      "R040"
+    ],
+    "url": "https://www.oit.ac.jp/laboratory/room/225/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E034",
+    "section": "other",
+    "visible": true,
+    "institution": "I013",
+    "unit": "L019",
+    "researchers": [
+      "R041"
+    ],
+    "url": "https://www.oit.ac.jp/laboratory/room/56/",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "E035",
+    "section": "other",
+    "visible": true,
+    "institution": "I014",
+    "unit": "L020",
+    "researchers": [
+      "R042"
+    ],
+    "url": "https://www.omu.ac.jp/i/about/staff/dci/",
+    "tags": [
+      "digital",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E036",
+    "section": "other",
+    "visible": true,
+    "institution": "I015",
+    "unit": "L021",
+    "researchers": [
+      "R043"
+    ],
+    "url": "https://kenkyu-s.osaka-sandai.ac.jp/cvclients/researchers/osukmmt?frame_id=327",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E037",
+    "section": "other",
+    "visible": true,
+    "institution": "I015",
+    "unit": "L022",
+    "researchers": [
+      "R044"
+    ],
+    "url": "https://kenkyu-s.osaka-sandai.ac.jp/cvclients/researchers/s-mochizuki?frame_id=327",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E038",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I016",
+    "unit": "L023",
+    "researchers": [
+      "R045"
+    ],
+    "url": "http://ssc.eei.eng.osaka-u.ac.jp/",
+    "tags": [
+      "analog",
+      "power",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E039",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I016",
+    "unit": "L024",
+    "researchers": [
+      "R046",
+      "R047",
+      "R048",
+      "R049"
+    ],
+    "url": "https://www-ise3.ist.osaka-u.ac.jp/",
+    "tags": [
+      "digital",
+      "sensor",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E040",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I016",
+    "unit": "L025",
+    "researchers": [
+      "R050",
+      "R051",
+      "R052",
+      "R053",
+      "R054"
+    ],
+    "url": "https://www-ise2.ist.osaka-u.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E041",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I016",
+    "unit": "L026",
+    "researchers": [
+      "R055",
+      "R056",
+      "R057",
+      "R058",
+      "R059"
+    ],
+    "url": "https://www.sanken.osaka-u.ac.jp/labs/aed/",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E042",
+    "section": "other",
+    "visible": true,
+    "institution": "I016",
+    "unit": "L027",
+    "researchers": [
+      "R060"
+    ],
+    "url": "https://www.cfi.eng.osaka-u.ac.jp/seeds/seeds_list_2/matsuoka_toshimasa_asso/",
+    "tags": [
+      "analog",
+      "rf"
+    ]
+  },
+  {
+    "id": "E043",
+    "section": "other",
+    "visible": true,
+    "institution": "I017",
+    "unit": "L028",
+    "researchers": [
+      "R061"
+    ],
+    "url": "https://www.osakac.ac.jp/whoslab/research/kitajima/",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E044",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I018",
+    "unit": "L029",
+    "researchers": [
+      "R062",
+      "R063",
+      "R064",
+      "R065"
+    ],
+    "url": "https://www-lsi.c.oka-pu.ac.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "digital",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E045",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I018",
+    "unit": "L030",
+    "researchers": [
+      "R066",
+      "R067"
+    ],
+    "url": "https://cdelab.github.io/",
+    "tags": [
+      "ai_arch",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E046",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L031",
+    "researchers": [
+      "R068",
+      "R069"
+    ],
+    "url": "https://www.rs.cs.okayama-u.ac.jp/",
+    "tags": [
+      "digital",
+      "io_opt",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E047",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L032",
+    "researchers": [
+      "R070"
+    ],
+    "url": "https://www.cc.okayama-u.ac.jp/~shdlab/",
+    "tags": [
+      "digital",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E048",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L033",
+    "researchers": [
+      "R071",
+      "R072"
+    ],
+    "url": "http://isec.ec.okayama-u.ac.jp/home/index.html",
+    "tags": [
+      "digital",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E049",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I019",
+    "unit": "L034",
+    "researchers": [
+      "R073",
+      "R074"
+    ],
+    "url": "https://www.cc.okayama-u.ac.jp/~emcdl/",
+    "tags": [
+      "rf",
+      "power",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E050",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L035",
+    "researchers": [
+      "R075"
+    ],
+    "url": "https://csl.ice.ous.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E051",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L036",
+    "researchers": [
+      "R076"
+    ],
+    "url": "https://upc.ice.ous.ac.jp/~uejima/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E052",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L037",
+    "researchers": [
+      "R077"
+    ],
+    "url": "https://s-ryoichi.github.io/sselab/ja/",
+    "tags": [
+      "digital",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E053",
+    "section": "other",
+    "visible": true,
+    "institution": "I020",
+    "unit": "L038",
+    "researchers": [
+      "R078"
+    ],
+    "url": "https://www.ice.ous.ac.jp/research/labo/ozaki/",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "E054",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I021",
+    "unit": "L039",
+    "researchers": [
+      "R079"
+    ],
+    "url": "https://www.eng.kagawa-u.ac.jp/~takao/",
+    "tags": [
+      "sensor"
+    ]
+  },
+  {
+    "id": "E055",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I021",
+    "unit": "L040",
+    "researchers": [
+      "R080"
+    ],
+    "url": "https://www.eng.kagawa-u.ac.jp/~tanji/",
+    "tags": [
+      "analog",
+      "rf",
+      "power",
+      "eda"
+    ]
+  },
+  {
+    "id": "E056",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I021",
+    "unit": "L041",
+    "researchers": [
+      "R081"
+    ],
+    "url": "https://nsci.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E057",
+    "section": "other",
+    "visible": true,
+    "institution": "I022",
+    "unit": "L042",
+    "researchers": [
+      "R082",
+      "R083"
+    ],
+    "url": "https://www.eee.kagoshima-u.ac.jp/introduction/",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E058",
+    "section": "other",
+    "visible": true,
+    "institution": "I023",
+    "unit": "L043",
+    "researchers": [
+      "R084"
+    ],
+    "url": "https://www.ee.kanagawa-u.ac.jp/subject/labo20.html",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E059",
+    "section": "other",
+    "visible": true,
+    "institution": "I023",
+    "unit": "L044",
+    "researchers": [
+      "R085",
+      "R086"
+    ],
+    "url": "https://www.ee.kanagawa-u.ac.jp/subject/labo11.html",
+    "tags": [
+      "rf",
+      "io_opt",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E060",
+    "section": "other",
+    "visible": true,
+    "institution": "I024",
+    "unit": null,
+    "researchers": [
+      "R087"
+    ],
+    "url": "https://www.kanazawa-gu.ac.jp/aboutus/teacher/infoeng-takagi/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E061",
+    "section": "other",
+    "visible": true,
+    "institution": "I025",
+    "unit": "L045",
+    "researchers": [
+      "R088"
+    ],
+    "url": "https://kitnet.jp/laboratories/labo0244/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E062",
+    "section": "other",
+    "visible": true,
+    "institution": "I025",
+    "unit": "L046",
+    "researchers": [
+      "R089"
+    ],
+    "url": "https://kitnet.jp/laboratories/labo0060/",
+    "tags": [
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E063",
+    "section": "other",
+    "visible": true,
+    "institution": "I025",
+    "unit": "L047",
+    "researchers": [
+      "R090"
+    ],
+    "url": "https://kitnet.jp/laboratories/labo0276/",
+    "tags": [
+      "analog",
+      "rf"
+    ]
+  },
+  {
+    "id": "E064",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I026",
+    "unit": "L048",
+    "researchers": [
+      "R091"
+    ],
+    "url": "https://ifdl.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E065",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I026",
+    "unit": "L049",
+    "researchers": [
+      "R092"
+    ],
+    "url": "https://mics.w3.kanazawa-u.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E066",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I026",
+    "unit": "L050",
+    "researchers": [
+      "R093"
+    ],
+    "url": "https://para-lab.ec.t.kanazawa-u.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E067",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I027",
+    "unit": "L051",
+    "researchers": [
+      "R094"
+    ],
+    "url": "https://wps.itc.kansai-u.ac.jp/ic-lab/",
+    "tags": [
+      "analog",
+      "rf",
+      "eda"
+    ]
+  },
+  {
+    "id": "E068",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I027",
+    "unit": "L052",
+    "researchers": [
+      "R095"
+    ],
+    "url": "https://www2.itc.kansai-u.ac.jp/~hikawa/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E069",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I028",
+    "unit": "L053",
+    "researchers": [
+      "R096"
+    ],
+    "url": "https://ist.ksc.kwansei.ac.jp/~ishiura/",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E070",
+    "section": "other",
+    "visible": true,
+    "institution": "I029",
+    "unit": "L054",
+    "researchers": [
+      "R097"
+    ],
+    "url": "https://www.kitakyu-u.ac.jp/env/faculty/d-media/introduction/shigetoshi-nakatake.html",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor",
+      "eda"
+    ]
+  },
+  {
+    "id": "E071",
+    "section": "other",
+    "visible": true,
+    "institution": "I029",
+    "unit": "L055",
+    "researchers": [
+      "R098"
+    ],
+    "url": "https://www.kitakyu-u.ac.jp/env/faculty/d-media/introduction/yasuhiro-takashima.html",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E072",
+    "section": "other",
+    "visible": true,
+    "institution": "I029",
+    "unit": "L056",
+    "researchers": [
+      "R099"
+    ],
+    "url": "https://www.kitakyu-u.ac.jp/env/faculty/d-media/introduction/makoto-sugihara.html",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E073",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I030",
+    "unit": "L057",
+    "researchers": [
+      "R100",
+      "R101"
+    ],
+    "url": "https://www1.gifu-u.ac.jp/~d_ito/commlab/",
+    "tags": [
+      "analog",
+      "digital",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E074",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I031",
+    "unit": "L058",
+    "researchers": [
+      "R102",
+      "R103"
+    ],
+    "url": "https://www.vlab.cse.kyutech.ac.jp/~wen/index.htm",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E075",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I031",
+    "unit": "L059",
+    "researchers": [
+      "R104",
+      "R105",
+      "R106"
+    ],
+    "url": "https://www.brain.kyutech.ac.jp/~tamukoh/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E076",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I031",
+    "unit": "L060",
+    "researchers": [
+      "R107"
+    ],
+    "url": "https://neuro.matrix.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E077",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I031",
+    "unit": "L061",
+    "researchers": [
+      "R108"
+    ],
+    "url": "https://tsunegi.lab.kyutech.ac.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E078",
+    "section": "other",
+    "visible": true,
+    "institution": "I031",
+    "unit": "L062",
+    "researchers": [
+      "R109"
+    ],
+    "url": "https://hyokadb02.jimu.kyutech.ac.jp/html/219_ja.html",
+    "tags": [
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E079",
+    "section": "other",
+    "visible": true,
+    "institution": "I031",
+    "unit": "L063",
+    "researchers": [
+      "R110"
+    ],
+    "url": "https://hyokadb02.jimu.kyutech.ac.jp/html/87_ja.html",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E080",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I032",
+    "unit": "L064",
+    "researchers": [
+      "R111",
+      "R112",
+      "R113",
+      "R114",
+      "R115",
+      "R116",
+      "R117",
+      "R118",
+      "R119"
+    ],
+    "url": "https://cpc.ait.kyushu-u.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E081",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I032",
+    "unit": "L065",
+    "researchers": [
+      "R120",
+      "R121"
+    ],
+    "url": "https://con.ed.kyushu-u.ac.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E082",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I032",
+    "unit": "L066",
+    "researchers": [
+      "R122",
+      "R123"
+    ],
+    "url": "https://yossvr0.ed.kyushu-u.ac.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E083",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I032",
+    "unit": "L067",
+    "researchers": [
+      "R124",
+      "R125"
+    ],
+    "url": "https://rfic.ed.kyushu-u.ac.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E084",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I033",
+    "unit": "L068",
+    "researchers": [
+      "R126",
+      "R127",
+      "R128",
+      "R129",
+      "R130",
+      "R131",
+      "R132",
+      "R133",
+      "R134"
+    ],
+    "url": "https://www-vlsi.es.kit.ac.jp/globalwiki/wiki.cgi",
+    "tags": [
+      "analog",
+      "power",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E085",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I034",
+    "unit": "L069",
+    "researchers": [
+      "R135"
+    ],
+    "url": "https://www.cc.kyoto-su.ac.jp/~myoshi/",
+    "tags": [
+      "eda",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E086",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I035",
+    "unit": "L070",
+    "researchers": [
+      "R136",
+      "R137",
+      "R138",
+      "R139",
+      "R140"
+    ],
+    "url": "https://vlsi.cce.i.kyoto-u.ac.jp/",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E087",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I035",
+    "unit": "L071",
+    "researchers": [
+      "R141",
+      "R142"
+    ],
+    "url": "https://id-lab.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "sensor",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E088",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I035",
+    "unit": "L072",
+    "researchers": [
+      "R143"
+    ],
+    "url": "https://cct.kuee.kyoto-u.ac.jp/",
+    "tags": [
+      "rf",
+      "power",
+      "eda"
+    ]
+  },
+  {
+    "id": "E089",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I035",
+    "unit": "L073",
+    "researchers": [
+      "R144"
+    ],
+    "url": "https://space.rish.kyoto-u.ac.jp/kojima-lab/index.php",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E090",
+    "section": "other",
+    "visible": true,
+    "institution": "I036",
+    "unit": "L074",
+    "researchers": [
+      "R145"
+    ],
+    "url": "https://kenkyu.tachibana-u.ac.jp/ktuhp/KgApp?resId=S000301",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E091",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I037",
+    "unit": "L075",
+    "researchers": [
+      "R146"
+    ],
+    "url": "https://www.ele.kindai.ac.jp/laboratory/kageyama/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E092",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I037",
+    "unit": "L076",
+    "researchers": [
+      "R147"
+    ],
+    "url": "https://ukez-lab.org/",
+    "tags": [
+      "digital",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E093",
+    "section": "other",
+    "visible": true,
+    "institution": "I037",
+    "unit": "L077",
+    "researchers": [
+      "R148"
+    ],
+    "url": "https://www.kindai.ac.jp/meikan/2158-takeuchi-yoshinori.html",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E094",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I038",
+    "unit": "L078",
+    "researchers": [
+      "R149",
+      "R150",
+      "R151"
+    ],
+    "url": "https://www.st.cs.kumamoto-u.ac.jp/arch/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E095",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I038",
+    "unit": "L079",
+    "researchers": [
+      "R152"
+    ],
+    "url": "https://kuma.osana-lab.org/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E096",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I038",
+    "unit": "L080",
+    "researchers": [
+      "R153",
+      "R154",
+      "R155"
+    ],
+    "url": "https://www.st.cs.kumamoto-u.ac.jp/isys/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E097",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I038",
+    "unit": "L081",
+    "researchers": [
+      "R156",
+      "R157",
+      "R158"
+    ],
+    "url": "https://sites.google.com/view/icpkg/",
+    "tags": [
+      "digital",
+      "io_opt",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E098",
+    "section": "other",
+    "visible": true,
+    "institution": "I038",
+    "unit": "L082",
+    "researchers": [
+      "R159"
+    ],
+    "url": "https://www.fast.kumamoto-u.ac.jp/gsst/newteacher/2346/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E099",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I039",
+    "unit": "L083",
+    "researchers": [
+      "R160"
+    ],
+    "url": "https://yumilab.ei.st.gunma-u.ac.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E100",
+    "section": "other",
+    "visible": true,
+    "institution": "I039",
+    "unit": null,
+    "researchers": [
+      "R161"
+    ],
+    "url": "https://researchers.st.gunma-u.ac.jp/960/",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E101",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I040",
+    "unit": "L084",
+    "researchers": [
+      "R162"
+    ],
+    "url": "https://keio-csg.github.io/ja/",
+    "tags": [
+      "analog",
+      "sensor",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E102",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I040",
+    "unit": "L085",
+    "researchers": [
+      "R163",
+      "R164",
+      "R165"
+    ],
+    "url": "https://www.iskr.elec.keio.ac.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E103",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I040",
+    "unit": "L086",
+    "researchers": [
+      "R166"
+    ],
+    "url": "https://www.nak.elec.keio.ac.jp/",
+    "tags": [
+      "analog",
+      "sensor",
+      "eda"
+    ]
+  },
+  {
+    "id": "E104",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I040",
+    "unit": "L087",
+    "researchers": [
+      "R167"
+    ],
+    "url": "https://www.arc.ics.keio.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E105",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I040",
+    "unit": "L088",
+    "researchers": [
+      "R168"
+    ],
+    "url": "https://ny.ics.keio.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E106",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I040",
+    "unit": "L089",
+    "researchers": [
+      "R169"
+    ],
+    "url": "https://www.acsl.ics.keio.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E107",
+    "section": "other",
+    "visible": true,
+    "institution": "I040",
+    "unit": null,
+    "researchers": [
+      "R170"
+    ],
+    "url": "https://www.keio.ac.jp/ja/researcher/100016643/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E108",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I041",
+    "unit": "L090",
+    "researchers": [
+      "R171",
+      "R172",
+      "R173",
+      "R174",
+      "R175",
+      "R176",
+      "R177",
+      "R178",
+      "R179"
+    ],
+    "url": "https://www-esys.kek.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor",
+      "eda"
+    ]
+  },
+  {
+    "id": "E109",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I042",
+    "unit": "L091",
+    "researchers": [
+      "R180"
+    ],
+    "url": "https://www.sceng.kochi-tech.ac.jp/mituyama/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E110",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I042",
+    "unit": "L092",
+    "researchers": [
+      "R181"
+    ],
+    "url": "https://sites.google.com/view/liaolab-jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E111",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I042",
+    "unit": "L093",
+    "researchers": [
+      "R182"
+    ],
+    "url": "https://iwatalab.jpn.org/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E112",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I042",
+    "unit": "L094",
+    "researchers": [
+      "R183"
+    ],
+    "url": "https://akihito-noda.github.io/lab-website/",
+    "tags": [
+      "rf",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E113",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I042",
+    "unit": "L095",
+    "researchers": [
+      "R184"
+    ],
+    "url": "https://www.lab.kochi-tech.ac.jp/future/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E114",
+    "section": "other",
+    "visible": true,
+    "institution": "I043",
+    "unit": "L096",
+    "researchers": [
+      "R185"
+    ],
+    "url": "http://www.is.kochi-u.ac.jp/staff/staff-j.html",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "E115",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I044",
+    "unit": "L097",
+    "researchers": [
+      "R186",
+      "R187",
+      "R188"
+    ],
+    "url": "https://www.edu.kobe-u.ac.jp/stin-seaqy/",
+    "tags": [
+      "analog",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E116",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I044",
+    "unit": "L098",
+    "researchers": [
+      "R189"
+    ],
+    "url": "https://www28.cs.kobe-u.ac.jp/",
+    "tags": [
+      "digital",
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E117",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I044",
+    "unit": "L099",
+    "researchers": [
+      "R190",
+      "R191"
+    ],
+    "url": "https://www.lab.kobe-u.ac.jp/eng-cas/es1/",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E118",
+    "section": "other",
+    "visible": true,
+    "institution": "I045",
+    "unit": "L100",
+    "researchers": [
+      "R192"
+    ],
+    "url": "https://www.sus.ac.jp/professor/jo_24matsuno/",
+    "tags": [
+      "analog",
+      "sensor",
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E119",
+    "section": "other",
+    "visible": true,
+    "institution": "I046",
+    "unit": null,
+    "researchers": [
+      "R193"
+    ],
+    "url": "https://www.chitose.ac.jp/course/teacher/64",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E120",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I047",
+    "unit": "L101",
+    "researchers": [
+      "R194",
+      "R195"
+    ],
+    "url": "http://research.nii.ac.jp/~koibuchi/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "io_opt",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E121",
+    "section": "other",
+    "visible": true,
+    "institution": "I047",
+    "unit": "L102",
+    "researchers": [
+      "R196"
+    ],
+    "url": "https://www.nii.ac.jp/faculty/architecture/goshima_masahiro/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E122",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I048",
+    "unit": "L103",
+    "researchers": [
+      "R197"
+    ],
+    "url": "https://www.sit.ac.jp/user/yoshiz_h/",
+    "tags": [
+      "analog",
+      "power"
+    ]
+  },
+  {
+    "id": "E123",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I049",
+    "unit": "L104",
+    "researchers": [
+      "R198"
+    ],
+    "url": "https://elc.eeap.saitama-u.ac.jp/",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E124",
+    "section": "other",
+    "visible": true,
+    "institution": "I049",
+    "unit": "L105",
+    "researchers": [
+      "R199"
+    ],
+    "url": "https://www.ics.saitama-u.ac.jp/research/",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E125",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I050",
+    "unit": "L106",
+    "researchers": [
+      "R200",
+      "R201",
+      "R202"
+    ],
+    "url": "http://www.ceng.ec.saga-u.ac.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E126",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I051",
+    "unit": "L107",
+    "researchers": [
+      "R203",
+      "R204",
+      "R205",
+      "R206"
+    ],
+    "url": "https://unit.aist.go.jp/sfrc/group_icdr.html",
+    "tags": [
+      "analog",
+      "sensor",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E127",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I051",
+    "unit": "L108",
+    "researchers": [
+      "R207",
+      "R208",
+      "R209",
+      "R210",
+      "R211"
+    ],
+    "url": "https://unit.aist.go.jp/sfrc/group_sicr.html",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E128",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I051",
+    "unit": "L109",
+    "researchers": [
+      "R212",
+      "R213",
+      "R214",
+      "R215",
+      "R216",
+      "R217",
+      "R218",
+      "R219"
+    ],
+    "url": "https://unit.aist.go.jp/sfrc/group_esdr.html",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E129",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I051",
+    "unit": "L110",
+    "researchers": [
+      "R220",
+      "R221"
+    ],
+    "url": "https://unit.aist.go.jp/adperc/ja/groups/pct.html",
+    "tags": [
+      "power"
+    ]
+  },
+  {
+    "id": "E130",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I052",
+    "unit": "L111",
+    "researchers": [
+      "R222"
+    ],
+    "url": "https://www.usp.ac.jp/gakubu/kogaku/gakubu/denshi/ectw/",
+    "tags": [
+      "analog",
+      "digital",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E131",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I053",
+    "unit": "L112",
+    "researchers": [
+      "R223",
+      "R224",
+      "R225",
+      "R226"
+    ],
+    "url": "http://www.idl.rie.shizuoka.ac.jp/",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E132",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I053",
+    "unit": "L113",
+    "researchers": [
+      "R227"
+    ],
+    "url": "http://www.idl.rie.shizuoka.ac.jp/~kagawa/",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E133",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I053",
+    "unit": "L114",
+    "researchers": [
+      "R228"
+    ],
+    "url": "https://wwp.shizuoka.ac.jp/futagawa/",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E134",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I053",
+    "unit": "L115",
+    "researchers": [
+      "R229",
+      "R230"
+    ],
+    "url": "https://wwp.shizuoka.ac.jp/vision-i/",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E135",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I053",
+    "unit": "L116",
+    "researchers": [
+      "R231"
+    ],
+    "url": "https://wwp.shizuoka.ac.jp/sekinelab/",
+    "tags": [
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E136",
+    "section": "other",
+    "visible": true,
+    "institution": "I053",
+    "unit": "L117",
+    "researchers": [
+      "R232"
+    ],
+    "url": "https://elec.eng.shizuoka.ac.jp/wordpress/research/staff_list/",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E137",
+    "section": "other",
+    "visible": true,
+    "institution": "I053",
+    "unit": "L118",
+    "researchers": [
+      "R233"
+    ],
+    "url": "https://www.inf.shizuoka.ac.jp/teacher/shiomi-akichika/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E138",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I054",
+    "unit": "L119",
+    "researchers": [
+      "R234"
+    ],
+    "url": "https://iicslab.sist-ee.org/",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E139",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I054",
+    "unit": "L120",
+    "researchers": [
+      "R235"
+    ],
+    "url": "https://wtlab.sist-ee.org/",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E140",
+    "section": "other",
+    "visible": true,
+    "institution": "I054",
+    "unit": "L121",
+    "researchers": [
+      "R236"
+    ],
+    "url": "https://www.sist.ac.jp/informatics/computer/laboratory/kono/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E141",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I055",
+    "unit": "L122",
+    "researchers": [
+      "R237"
+    ],
+    "url": "https://sites.google.com/shibaura-it.ac.jp/khata-lab",
+    "tags": [
+      "power"
+    ]
+  },
+  {
+    "id": "E142",
+    "section": "other",
+    "visible": true,
+    "institution": "I055",
+    "unit": "L123",
+    "researchers": [
+      "R238"
+    ],
+    "url": "https://www.shibaura-it.ac.jp/faculty/laboratory/00004.html",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E143",
+    "section": "other",
+    "visible": true,
+    "institution": "I055",
+    "unit": "L124",
+    "researchers": [
+      "R239"
+    ],
+    "url": "https://www.shibaura-it.ac.jp/faculty/laboratory/00258.html",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E144",
+    "section": "other",
+    "visible": true,
+    "institution": "I055",
+    "unit": "L125",
+    "researchers": [
+      "R240"
+    ],
+    "url": "https://www.ice.shibaura-it.ac.jp/kyoin/tanaka/",
+    "tags": [
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E145",
+    "section": "other",
+    "visible": true,
+    "institution": "I056",
+    "unit": "L126",
+    "researchers": [
+      "R241"
+    ],
+    "url": "https://www.cis.shimane-u.ac.jp/staff",
+    "tags": [
+      "digital",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E146",
+    "section": "other",
+    "visible": true,
+    "institution": "I057",
+    "unit": "L127",
+    "researchers": [
+      "R242"
+    ],
+    "url": "https://fst.sophia.ac.jp/faculty/hitoshi-hayashi",
+    "tags": [
+      "rf",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E147",
+    "section": "other",
+    "visible": true,
+    "institution": "I058",
+    "unit": "L128",
+    "researchers": [
+      "R243"
+    ],
+    "url": "https://www.shonan-it.ac.jp/faculties/electronic/laboratory/t-kaho/",
+    "tags": [
+      "rf"
+    ]
+  },
+  {
+    "id": "E148",
+    "section": "other",
+    "visible": true,
+    "institution": "I058",
+    "unit": "L129",
+    "researchers": [
+      "R244"
+    ],
+    "url": "https://www.shonan-it.ac.jp/teachers/engineering/k-matsunaga/",
+    "tags": [
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E149",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I059",
+    "unit": "L130",
+    "researchers": [
+      "R245"
+    ],
+    "url": "https://www.nict.go.jp/frontier/terahz/",
+    "tags": [
+      "analog",
+      "rf"
+    ]
+  },
+  {
+    "id": "E150",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I059",
+    "unit": "L131",
+    "researchers": [
+      "R246",
+      "R247",
+      "R248",
+      "R249",
+      "R250",
+      "R251",
+      "R252"
+    ],
+    "url": "https://www2.nict.go.jp/super/index.html",
+    "tags": [
+      "digital",
+      "sensor",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E151",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I060",
+    "unit": "L132",
+    "researchers": [
+      "R253"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/chair/elec024/",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E152",
+    "section": "other",
+    "visible": true,
+    "institution": "I060",
+    "unit": "L133",
+    "researchers": [
+      "R254"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/teachers/Shimpei_Sato.pdf",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E153",
+    "section": "other",
+    "visible": true,
+    "institution": "I060",
+    "unit": "L134",
+    "researchers": [
+      "R255"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/teachers/Koh_Johguchi.pdf",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E154",
+    "section": "other",
+    "visible": true,
+    "institution": "I061",
+    "unit": "L135",
+    "researchers": [
+      "R256"
+    ],
+    "url": "https://www.soka.ac.jp/bio/labo/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E155",
+    "section": "other",
+    "visible": true,
+    "institution": "I062",
+    "unit": "L136",
+    "researchers": [
+      "R257"
+    ],
+    "url": "https://web.cis.sojo-u.ac.jp/index.php/yamaji-takafumi.html",
+    "tags": [
+      "analog",
+      "rf"
+    ]
+  },
+  {
+    "id": "E156",
+    "section": "other",
+    "visible": true,
+    "institution": "I063",
+    "unit": "L137",
+    "researchers": [
+      "R258"
+    ],
+    "url": "https://www.daido-it.ac.jp/dept/electronic/prof/prof09.html",
+    "tags": [
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E157",
+    "section": "other",
+    "visible": true,
+    "institution": "I064",
+    "unit": "L138",
+    "researchers": [
+      "R259"
+    ],
+    "url": "https://www.tamagawa.ac.jp/college_of_engineering/teachers/detail/108hori.html",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E158",
+    "section": "other",
+    "visible": true,
+    "institution": "I065",
+    "unit": "L139",
+    "researchers": [
+      "R260"
+    ],
+    "url": "https://ssme-chibatech.jp/teacher/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E159",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I066",
+    "unit": "L140",
+    "researchers": [
+      "R261",
+      "R262"
+    ],
+    "url": "https://www.icsd2.tj.chiba-u.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E160",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I066",
+    "unit": "L141",
+    "researchers": [
+      "R263",
+      "R264"
+    ],
+    "url": "https://www.s-lab.nd.chiba-u.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "power",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E161",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I066",
+    "unit": "L142",
+    "researchers": [
+      "R265",
+      "R266",
+      "R267"
+    ],
+    "url": "https://sites.google.com/view/ito-shimobaba-lab/home",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E162",
+    "section": "other",
+    "visible": true,
+    "institution": "I067",
+    "unit": "L143",
+    "researchers": [
+      "R268"
+    ],
+    "url": "https://c-research.chuo-u.ac.jp/html/100003256_ja.html",
+    "tags": [
+      "analog",
+      "eda"
+    ]
+  },
+  {
+    "id": "E163",
+    "section": "other",
+    "visible": true,
+    "institution": "I068",
+    "unit": "L144",
+    "researchers": [
+      "R269"
+    ],
+    "url": "https://www.chukyo-u.ac.jp/educate/secu/information/professor.html",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E164",
+    "section": "other",
+    "visible": true,
+    "institution": "I068",
+    "unit": "L145",
+    "researchers": [
+      "R270"
+    ],
+    "url": "https://www.chukyo-u.ac.jp/educate/secu/electric/professor.html",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E165",
+    "section": "other",
+    "visible": true,
+    "institution": "I069",
+    "unit": "L146",
+    "researchers": [
+      "R271"
+    ],
+    "url": "https://research-db.chubu.ac.jp/chbhp/KgApp/k03/resid/S002041",
+    "tags": [
+      "analog",
+      "rf",
+      "digital"
+    ]
+  },
+  {
+    "id": "E166",
+    "section": "other",
+    "visible": true,
+    "institution": "I070",
+    "unit": null,
+    "researchers": [
+      "R272"
+    ],
+    "url": "https://researchmap.jp/motoi178",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E167",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I071",
+    "unit": "L147",
+    "researchers": [
+      "R273",
+      "R274",
+      "R275"
+    ],
+    "url": "https://www.lila.cs.tsukuba.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E168",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I071",
+    "unit": "L148",
+    "researchers": [
+      "R276"
+    ],
+    "url": "https://www.islab.cs.tsukuba.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E169",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I071",
+    "unit": "L149",
+    "researchers": [
+      "R277"
+    ],
+    "url": "https://www.cs.tsukuba.ac.jp/~shouno/",
+    "tags": [
+      "analog"
+    ]
+  },
+  {
+    "id": "E170",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I071",
+    "unit": "L150",
+    "researchers": [
+      "R278"
+    ],
+    "url": "https://www.cs.tsukuba.ac.jp/~san/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E171",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I071",
+    "unit": "L151",
+    "researchers": [
+      "R279"
+    ],
+    "url": "https://www.edge.cs.tsukuba.ac.jp/",
+    "tags": [
+      "digital",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E172",
+    "section": "other",
+    "visible": true,
+    "institution": "I072",
+    "unit": null,
+    "researchers": [
+      "R280"
+    ],
+    "url": "https://www3.med.teikyo-u.ac.jp/profile/ja.266435651d4ec781.html",
+    "tags": [
+      "analog",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E173",
+    "section": "other",
+    "visible": true,
+    "institution": "I072",
+    "unit": "L152",
+    "researchers": [
+      "R281"
+    ],
+    "url": "https://www.teikyo-u.ac.jp/faculties/science_tech/labo/human_info_sys_tanamoto",
+    "tags": [
+      "digital",
+      "eda",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E174",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I073",
+    "unit": "L153",
+    "researchers": [
+      "R282"
+    ],
+    "url": "http://vlsilab.ee.uec.ac.jp/vlsilab/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E175",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I073",
+    "unit": "L154",
+    "researchers": [
+      "R283",
+      "R284"
+    ],
+    "url": "https://www.mwsys.cei.uec.ac.jp/index.html",
+    "tags": [
+      "rf",
+      "power",
+      "digital"
+    ]
+  },
+  {
+    "id": "E176",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I073",
+    "unit": "L155",
+    "researchers": [
+      "R285",
+      "R286",
+      "R287"
+    ],
+    "url": "https://sakiyama-lab.jp/",
+    "tags": [
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E177",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I073",
+    "unit": "L156",
+    "researchers": [
+      "R288"
+    ],
+    "url": "https://www.sugawara-lab.jp/",
+    "tags": [
+      "sensor",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E178",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I073",
+    "unit": "L157",
+    "researchers": [
+      "R289"
+    ],
+    "url": "https://satoh.cs.uec.ac.jp/ja/index.html",
+    "tags": [
+      "digital",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E179",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I073",
+    "unit": "L158",
+    "researchers": [
+      "R290",
+      "R291",
+      "R292"
+    ],
+    "url": "https://www.hpc.is.uec.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E180",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I073",
+    "unit": "L159",
+    "researchers": [
+      "R293"
+    ],
+    "url": "https://narumi.cs.uec.ac.jp/",
+    "tags": [
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E181",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I073",
+    "unit": "L160",
+    "researchers": [
+      "R294",
+      "R295"
+    ],
+    "url": "https://www.mizugaki.es.uec.ac.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E182",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I073",
+    "unit": "L161",
+    "researchers": [
+      "R296"
+    ],
+    "url": "https://www.kayanolab.cei.uec.ac.jp/",
+    "tags": [
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E183",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I073",
+    "unit": "L162",
+    "researchers": [
+      "R297"
+    ],
+    "url": "https://www.emclab.cei.uec.ac.jp/",
+    "tags": [
+      "rf",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E184",
+    "section": "other",
+    "visible": true,
+    "institution": "I074",
+    "unit": "L163",
+    "researchers": [
+      "R298"
+    ],
+    "url": "https://www.u-tokai.ac.jp/ud-information-and-telecommunication-engineering/research-introduction/fukuhara_masaaki/",
+    "tags": [
+      "analog",
+      "digital"
+    ]
+  },
+  {
+    "id": "E185",
+    "section": "other",
+    "visible": true,
+    "institution": "I074",
+    "unit": "L164",
+    "researchers": [
+      "R299"
+    ],
+    "url": "https://www.u-tokai.ac.jp/ud-humanities-and-science/news/1244/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E186",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L165",
+    "researchers": [
+      "R300",
+      "R301",
+      "R302",
+      "R303",
+      "R304",
+      "R305"
+    ],
+    "url": "https://www.ssc.p.isct.ac.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "eda"
+    ]
+  },
+  {
+    "id": "E187",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L166",
+    "researchers": [
+      "R306",
+      "R307"
+    ],
+    "url": "https://shirane-lab.ee.e.titech.ac.jp/",
+    "tags": [
+      "rf",
+      "power",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E188",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L167",
+    "researchers": [
+      "R308",
+      "R309",
+      "R310",
+      "R311"
+    ],
+    "url": "https://ateal.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E189",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L168",
+    "researchers": [
+      "R312",
+      "R313"
+    ],
+    "url": "https://www.tokuda-lab.ee.e.titech.ac.jp/",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E190",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L169",
+    "researchers": [
+      "R314",
+      "R315"
+    ],
+    "url": "https://www.first.iir.isct.ac.jp/sugaharalab/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E191",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L170",
+    "researchers": [
+      "R316"
+    ],
+    "url": "https://www.cas.ict.eng.isct.ac.jp/",
+    "tags": [
+      "analog",
+      "power",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E192",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L171",
+    "researchers": [
+      "R317",
+      "R318",
+      "R319"
+    ],
+    "url": "https://www.eda.ict.eng.isct.ac.jp/",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E193",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L172",
+    "researchers": [
+      "R320",
+      "R321"
+    ],
+    "url": "https://www.vlsi.ict.eng.isct.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E194",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L173",
+    "researchers": [
+      "R322",
+      "R323",
+      "R324"
+    ],
+    "url": "http://www.artic.iir.isct.ac.jp/wp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E195",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L174",
+    "researchers": [
+      "R325"
+    ],
+    "url": "https://sites.google.com/site/thiemcv/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E196",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L175",
+    "researchers": [
+      "R326"
+    ],
+    "url": "https://titech-caras.github.io/",
+    "tags": [
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E197",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L176",
+    "researchers": [
+      "R327"
+    ],
+    "url": "https://hemingsun-lab.github.io/ja/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E198",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L177",
+    "researchers": [
+      "R328"
+    ],
+    "url": "https://www.ac2.scrc.iir.isct.ac.jp/",
+    "tags": [
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E199",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L178",
+    "researchers": [
+      "R329"
+    ],
+    "url": "https://www.sakamotolab.net/",
+    "tags": [
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E200",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L179",
+    "researchers": [
+      "R330",
+      "R331",
+      "R332",
+      "R333",
+      "R334"
+    ],
+    "url": "https://www.opto.ee.eng.isct.ac.jp/",
+    "tags": [
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E201",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L180",
+    "researchers": [
+      "R335"
+    ],
+    "url": "http://www.wave.ee.eng.isct.ac.jp/",
+    "tags": [
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E202",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L181",
+    "researchers": [
+      "R336",
+      "R337",
+      "R338",
+      "R339"
+    ],
+    "url": "https://vcsel-www.pi.titech.ac.jp/index-j.html",
+    "tags": [
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E203",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L182",
+    "researchers": [
+      "R340",
+      "R341",
+      "R342",
+      "R343",
+      "R344"
+    ],
+    "url": "https://www.wow.first.iir.isct.ac.jp/",
+    "tags": [
+      "power",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E204",
+    "section": "other",
+    "visible": true,
+    "institution": "I075",
+    "unit": null,
+    "researchers": [
+      "R345"
+    ],
+    "url": "https://strdb.s.isct.ac.jp/html/100001509_ja.html",
+    "tags": [
+      "analog",
+      "eda",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E205",
+    "section": "other",
+    "visible": true,
+    "institution": "I075",
+    "unit": "L183",
+    "researchers": [
+      "R346"
+    ],
+    "url": "https://strdb.s.isct.ac.jp/html/100001722_ja.html",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E206",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I076",
+    "unit": "L184",
+    "researchers": [
+      "R347"
+    ],
+    "url": "https://www.eng.t-kougei.ac.jp/icpe/",
+    "tags": [
+      "analog",
+      "power"
+    ]
+  },
+  {
+    "id": "E207",
+    "section": "other",
+    "visible": true,
+    "institution": "I077",
+    "unit": "L185",
+    "researchers": [
+      "R348"
+    ],
+    "url": "https://www.tid.ac.jp/contents/professor/toshiyuki-shibuya/",
+    "tags": [
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E208",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L186",
+    "researchers": [
+      "R349",
+      "R350",
+      "R351",
+      "R352"
+    ],
+    "url": "https://www.mos.t.u-tokyo.ac.jp/ikeda2/",
+    "tags": [
+      "digital",
+      "sensor",
+      "eda",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E209",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L187",
+    "researchers": [
+      "R353",
+      "R354",
+      "R355",
+      "R351"
+    ],
+    "url": "https://www.mos.t.u-tokyo.ac.jp/iizuka/",
+    "tags": [
+      "analog",
+      "rf",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E210",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L188",
+    "researchers": [
+      "R356",
+      "R357"
+    ],
+    "url": "http://icdesign.iis.u-tokyo.ac.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E211",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L189",
+    "researchers": [
+      "R358",
+      "R359"
+    ],
+    "url": "https://klab.t.u-tokyo.ac.jp/",
+    "tags": [
+      "power",
+      "digital",
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E212",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L190",
+    "researchers": [
+      "R360",
+      "R361"
+    ],
+    "url": "https://co-design.t.u-tokyo.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E213",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L191",
+    "researchers": [
+      "R362",
+      "R363",
+      "R364"
+    ],
+    "url": "https://www.if.t.u-tokyo.ac.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E214",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L192",
+    "researchers": [
+      "R365",
+      "R366"
+    ],
+    "url": "https://nano-lsi.iis.u-tokyo.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E215",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L193",
+    "researchers": [
+      "R367"
+    ],
+    "url": "https://www.neumis.iis.u-tokyo.ac.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E216",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L194",
+    "researchers": [
+      "R368"
+    ],
+    "url": "https://sites.google.com/g.ecc.u-tokyo.ac.jp/takenaka-lab/",
+    "tags": [
+      "sensor",
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E217",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L195",
+    "researchers": [
+      "R369"
+    ],
+    "url": "https://www.tlab.t.u-tokyo.ac.jp/",
+    "tags": [
+      "sensor",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E218",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L196",
+    "researchers": [
+      "R370"
+    ],
+    "url": "https://shibashintaro.com/",
+    "tags": [
+      "digital",
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E219",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L197",
+    "researchers": [
+      "R371"
+    ],
+    "url": "https://sites.google.com/view/casys-ja/",
+    "tags": [
+      "ai_arch",
+      "eda",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E220",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L198",
+    "researchers": [
+      "R372",
+      "R373",
+      "R374",
+      "R375"
+    ],
+    "url": "https://hal.ipc.i.u-tokyo.ac.jp/ja/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E221",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L199",
+    "researchers": [
+      "R376",
+      "R377"
+    ],
+    "url": "https://www.mtl.t.u-tokyo.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E222",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L200",
+    "researchers": [
+      "R377"
+    ],
+    "url": "https://kadomoto-lab.org/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "io_opt",
+      "eda"
+    ]
+  },
+  {
+    "id": "E223",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L201",
+    "researchers": [
+      "R378"
+    ],
+    "url": "https://www.rsg.ci.i.u-tokyo.ac.jp/lab/",
+    "tags": [
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E224",
+    "section": "other",
+    "visible": true,
+    "institution": "I078",
+    "unit": "L202",
+    "researchers": [
+      "R379"
+    ],
+    "url": "https://www.eeis.t.u-tokyo.ac.jp/staff/kobayashi-daisuke/",
+    "tags": [
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E225",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I079",
+    "unit": "L203",
+    "researchers": [
+      "R380"
+    ],
+    "url": "https://www.re.dendai.ac.jp/lab/tsukaharalab/tsukaharalab.html",
+    "tags": [
+      "digital",
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E226",
+    "section": "other",
+    "visible": true,
+    "institution": "I079",
+    "unit": "L204",
+    "researchers": [
+      "R381"
+    ],
+    "url": "https://ra-data.dendai.ac.jp/tduhp/KgApp/k03/resid/S000439",
+    "tags": [
+      "digital",
+      "sensor",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E227",
+    "section": "other",
+    "visible": true,
+    "institution": "I079",
+    "unit": "L205",
+    "researchers": [
+      "R382"
+    ],
+    "url": "http://www.c.dendai.ac.jp/teachers/egawa/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E228",
+    "section": "other",
+    "visible": true,
+    "institution": "I079",
+    "unit": null,
+    "researchers": [
+      "R383"
+    ],
+    "url": "https://ra-data.dendai.ac.jp/tduhp/KgApp/k03/resid/S000232",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E229",
+    "section": "other",
+    "visible": true,
+    "institution": "I080",
+    "unit": "L206",
+    "researchers": [
+      "R384",
+      "R385"
+    ],
+    "url": "https://tcu-labo.com/staff/result?staff_cd=teach041",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E230",
+    "section": "other",
+    "visible": true,
+    "institution": "I081",
+    "unit": "L207",
+    "researchers": [
+      "R386"
+    ],
+    "url": "https://cs.sd.tmu.ac.jp/staffs/staff_miurayukiya.html",
+    "tags": [
+      "analog",
+      "digital",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E231",
+    "section": "other",
+    "visible": true,
+    "institution": "I081",
+    "unit": "L208",
+    "researchers": [
+      "R387"
+    ],
+    "url": "https://cs.sd.tmu.ac.jp/staffs/staff_fukumotosatoshi.html",
+    "tags": [
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E232",
+    "section": "other",
+    "visible": true,
+    "institution": "I081",
+    "unit": "L209",
+    "researchers": [
+      "R388"
+    ],
+    "url": "https://www.tmu.ac.jp/stafflist/data/ka/480.html",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E233",
+    "section": "other",
+    "visible": true,
+    "institution": "I081",
+    "unit": null,
+    "researchers": [
+      "R389"
+    ],
+    "url": "https://cs.sd.tmu.ac.jp/staffs/staff_oshioreon.html",
+    "tags": [
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E234",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I082",
+    "unit": "L210",
+    "researchers": [
+      "R390"
+    ],
+    "url": "https://www.nj.cs.tuat.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E235",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I082",
+    "unit": "L211",
+    "researchers": [
+      "R391"
+    ],
+    "url": "https://www.fjlab.ei.tuat.ac.jp/",
+    "tags": [
+      "eda"
+    ]
+  },
+  {
+    "id": "E236",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I082",
+    "unit": "L212",
+    "researchers": [
+      "R392",
+      "R393"
+    ],
+    "url": "https://web.tuat.ac.jp/~hiroe/index.html",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E237",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I083",
+    "unit": "L213",
+    "researchers": [
+      "R394",
+      "R395"
+    ],
+    "url": "https://www.rs.tus.ac.jp/kishida/",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E238",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I083",
+    "unit": "L214",
+    "researchers": [
+      "R396"
+    ],
+    "url": "https://www.rs.tus.ac.jp/takanolab/",
+    "tags": [
+      "analog",
+      "rf"
+    ]
+  },
+  {
+    "id": "E239",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I083",
+    "unit": "L215",
+    "researchers": [
+      "R397",
+      "R398",
+      "R399"
+    ],
+    "url": "https://www.rs.tus.ac.jp/hamalab/",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E240",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I083",
+    "unit": "L216",
+    "researchers": [
+      "R400"
+    ],
+    "url": "https://www.rs.tus.ac.jp/koshiba/ja/",
+    "tags": [
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E241",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I083",
+    "unit": "L217",
+    "researchers": [
+      "R401"
+    ],
+    "url": "https://kanemoto.tech/home/",
+    "tags": [
+      "analog",
+      "power",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E242",
+    "section": "other",
+    "visible": true,
+    "institution": "I083",
+    "unit": "L218",
+    "researchers": [
+      "R402"
+    ],
+    "url": "https://www.tus.ac.jp/ridai/doc/ji/RIJIA01Detail.php?act=pos&kin=ken&diu=69ac",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E243",
+    "section": "other",
+    "visible": true,
+    "institution": "I083",
+    "unit": "L219",
+    "researchers": [
+      "R403"
+    ],
+    "url": "https://www.rs.tus.ac.jp/ae/lab_computer.html",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E244",
+    "section": "other",
+    "visible": true,
+    "institution": "I084",
+    "unit": null,
+    "researchers": [
+      "R404"
+    ],
+    "url": "https://www.tohoku-gakuin.ac.jp/faculty/engineering/ict/staff/kaminaga.html",
+    "tags": [
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E245",
+    "section": "other",
+    "visible": true,
+    "institution": "I084",
+    "unit": null,
+    "researchers": [
+      "R405"
+    ],
+    "url": "https://www.tohoku-gakuin.ac.jp/faculty/engineering/ict/staff/yoshikawa.html",
+    "tags": [
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E246",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I085",
+    "unit": "L220",
+    "researchers": [
+      "R406"
+    ],
+    "url": "https://labs.eis.tohtech.ac.jp/muroyama/index.html",
+    "tags": [
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E247",
+    "section": "other",
+    "visible": true,
+    "institution": "I085",
+    "unit": "L221",
+    "researchers": [
+      "R407"
+    ],
+    "url": "https://ice-tohtech.jp/labs/suzuki/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E248",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L222",
+    "researchers": [
+      "R408",
+      "R409",
+      "R410"
+    ],
+    "url": "https://www.ngc.riec.tohoku.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E249",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L223",
+    "researchers": [
+      "R411",
+      "R412",
+      "R413"
+    ],
+    "url": "https://www.wit.riec.tohoku.ac.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "digital"
+    ]
+  },
+  {
+    "id": "E250",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L224",
+    "researchers": [
+      "R414",
+      "R415"
+    ],
+    "url": "https://www.ecsis.riec.tohoku.ac.jp/",
+    "tags": [
+      "digital",
+      "eda",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E251",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L225",
+    "researchers": [
+      "R416",
+      "R417",
+      "R418"
+    ],
+    "url": "https://www.sato.riec.tohoku.ac.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E252",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L226",
+    "researchers": [
+      "R419",
+      "R420",
+      "R421",
+      "R422",
+      "R423",
+      "R424"
+    ],
+    "url": "https://www.spin.riec.tohoku.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E253",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L227",
+    "researchers": [
+      "R425"
+    ],
+    "url": "https://www.ecei.tohoku.ac.jp/endohlab/",
+    "tags": [
+      "power",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E254",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L228",
+    "researchers": [
+      "R426",
+      "R427"
+    ],
+    "url": "https://felectronics.ecei.tohoku.ac.jp/",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E255",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L229",
+    "researchers": [
+      "R428"
+    ],
+    "url": "https://www.lbc.mech.tohoku.ac.jp/",
+    "tags": [
+      "analog",
+      "sensor",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E256",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L230",
+    "researchers": [
+      "R429",
+      "R430"
+    ],
+    "url": "https://fukushima.mech.tohoku.ac.jp/",
+    "tags": [
+      "sensor",
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E257",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L231",
+    "researchers": [
+      "R431",
+      "R432",
+      "R433",
+      "R434",
+      "R435"
+    ],
+    "url": "https://www.mems.mech.tohoku.ac.jp/",
+    "tags": [
+      "rf",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E258",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L232",
+    "researchers": [
+      "R436",
+      "R437",
+      "R438"
+    ],
+    "url": "https://www.ecei.tohoku.ac.jp/hariyama-lab/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E259",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L233",
+    "researchers": [
+      "R439"
+    ],
+    "url": "https://nakaharalab.github.io/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E260",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L234",
+    "researchers": [
+      "R440"
+    ],
+    "url": "https://physcirc.apph.tohoku.ac.jp/",
+    "tags": [
+      "digital",
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E261",
+    "section": "other",
+    "visible": true,
+    "institution": "I086",
+    "unit": "L235",
+    "researchers": [
+      "R441",
+      "R442",
+      "R443",
+      "R444",
+      "R445"
+    ],
+    "url": "https://www.riec.tohoku.ac.jp/ja/organization/section1/nano_photoelectronics/",
+    "tags": [
+      "rf",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E262",
+    "section": "other",
+    "visible": true,
+    "institution": "I087",
+    "unit": "L236",
+    "researchers": [
+      "R446"
+    ],
+    "url": "https://www.toyo.ac.jp/staff/26025.html",
+    "tags": [
+      "power",
+      "digital",
+      "io_opt",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E263",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I088",
+    "unit": "L237",
+    "researchers": [
+      "R447",
+      "R448"
+    ],
+    "url": "http://nlab.ee.tokushima-u.ac.jp/nishio.htm",
+    "tags": [
+      "analog",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E264",
+    "section": "other",
+    "visible": true,
+    "institution": "I088",
+    "unit": "L238",
+    "researchers": [
+      "R449",
+      "R450"
+    ],
+    "url": "https://www.ee.tokushima-u.ac.jp/re/laboratorys/",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E265",
+    "section": "other",
+    "visible": true,
+    "institution": "I088",
+    "unit": "L239",
+    "researchers": [
+      "R451",
+      "R452"
+    ],
+    "url": "https://www.ee.tokushima-u.ac.jp/re/laboratorys/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E266",
+    "section": "other",
+    "visible": true,
+    "institution": "I089",
+    "unit": "L240",
+    "researchers": [
+      "R453"
+    ],
+    "url": "https://www.bunri-u.ac.jp/about/pub-info/edu-info/teacher/kawai-hiroyuki/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E267",
+    "section": "other",
+    "visible": true,
+    "institution": "I089",
+    "unit": "L241",
+    "researchers": [
+      "R454"
+    ],
+    "url": "https://www.bunri-u.ac.jp/about/pub-info/edu-info/teacher/kawata-junji/",
+    "tags": [
+      "analog",
+      "eda"
+    ]
+  },
+  {
+    "id": "E268",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I090",
+    "unit": "L242",
+    "researchers": [
+      "R455"
+    ],
+    "url": "https://tiwata53.wixsite.com/my-site",
+    "tags": [
+      "analog",
+      "sensor",
+      "io_opt",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E269",
+    "section": "other",
+    "visible": true,
+    "institution": "I090",
+    "unit": "L243",
+    "researchers": [
+      "R456"
+    ],
+    "url": "https://eee.pu-toyama.ac.jp/device/",
+    "tags": [
+      "analog",
+      "digital",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E270",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I091",
+    "unit": "L244",
+    "researchers": [
+      "R457",
+      "R458"
+    ],
+    "url": "https://sites.google.com/view/kawanogroup",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E271",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I091",
+    "unit": "L245",
+    "researchers": [
+      "R459"
+    ],
+    "url": "http://meta.ccs.ee.tut.ac.jp/ich/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E272",
+    "section": "other",
+    "visible": true,
+    "institution": "I091",
+    "unit": "L246",
+    "researchers": [
+      "R460",
+      "R461",
+      "R462"
+    ],
+    "url": "https://www.tut.ac.jp/university/faculty/eiiris/115.html",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E273",
+    "section": "other",
+    "visible": true,
+    "institution": "I091",
+    "unit": "L247",
+    "researchers": [
+      "R463"
+    ],
+    "url": "https://www.tut.ac.jp/university/faculty/ee/post_152.html",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E274",
+    "section": "other",
+    "visible": true,
+    "institution": "I091",
+    "unit": "L248",
+    "researchers": [
+      "R464",
+      "R465"
+    ],
+    "url": "https://www.tut.ac.jp/university/faculty/ee/641.html",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E275",
+    "section": "other",
+    "visible": true,
+    "institution": "I091",
+    "unit": "L249",
+    "researchers": [
+      "R466"
+    ],
+    "url": "https://www.tut.ac.jp/university/faculty/ee/post_159.html",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E276",
+    "section": "other",
+    "visible": true,
+    "institution": "I091",
+    "unit": "L250",
+    "researchers": [
+      "R467",
+      "R468"
+    ],
+    "url": "https://www.tut.ac.jp/university/faculty/ee/post_35.html",
+    "tags": [
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E277",
+    "section": "other",
+    "visible": true,
+    "institution": "I091",
+    "unit": "L251",
+    "researchers": [
+      "R469"
+    ],
+    "url": "https://www.tut.ac.jp/university/faculty/ee/post_157.html",
+    "tags": [
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E278",
+    "section": "other",
+    "visible": true,
+    "institution": "I091",
+    "unit": "L252",
+    "researchers": [
+      "R470"
+    ],
+    "url": "https://www.tut.ac.jp/university/faculty/cs/post_48.html",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E279",
+    "section": "other",
+    "visible": true,
+    "institution": "I092",
+    "unit": "L253",
+    "researchers": [
+      "R471"
+    ],
+    "url": "https://www.nias.ac.jp/teachers/detail.php?id=1165",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E280",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I093",
+    "unit": "L254",
+    "researchers": [
+      "R472"
+    ],
+    "url": "https://pemsic.eee.nagasaki-u.ac.jp/",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E281",
+    "section": "other",
+    "visible": true,
+    "institution": "I093",
+    "unit": "L255",
+    "researchers": [
+      "R473",
+      "R474"
+    ],
+    "url": "https://www.idsci.nagasaki-u.ac.jp/research/faculty-list/staff9",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E282",
+    "section": "other",
+    "visible": true,
+    "institution": "I093",
+    "unit": null,
+    "researchers": [
+      "R475"
+    ],
+    "url": "https://www.ist.nagasaki-u.ac.jp/professors/doctoral-degree/doc-symbiotic/engineering-information",
+    "tags": [
+      "analog",
+      "rf"
+    ]
+  },
+  {
+    "id": "E283",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I094",
+    "unit": "L256",
+    "researchers": [
+      "R476",
+      "R477"
+    ],
+    "url": "http://tsumulab.org/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E284",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I094",
+    "unit": "L257",
+    "researchers": [
+      "R478",
+      "R479"
+    ],
+    "url": "https://wlab.web.nitech.ac.jp/wp/",
+    "tags": [
+      "rf",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E285",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I095",
+    "unit": "L258",
+    "researchers": [
+      "R480"
+    ],
+    "url": "https://vlsi.nuee.nagoya-u.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E286",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I095",
+    "unit": "L259",
+    "researchers": [
+      "R481",
+      "R482"
+    ],
+    "url": "https://eec-css.sakura.ne.jp/",
+    "tags": [
+      "ai_arch",
+      "eda",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E287",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I095",
+    "unit": "L260",
+    "researchers": [
+      "R483",
+      "R484",
+      "R485",
+      "R486"
+    ],
+    "url": "https://nanoflex.jp/public-j/new/index.html",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor",
+      "eda"
+    ]
+  },
+  {
+    "id": "E288",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I095",
+    "unit": "L261",
+    "researchers": [
+      "R487"
+    ],
+    "url": "https://www.net.itc.nagoya-u.ac.jp/~shimada/index.html",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E289",
+    "section": "other",
+    "visible": true,
+    "institution": "I095",
+    "unit": "L262",
+    "researchers": [
+      "R488",
+      "R489"
+    ],
+    "url": "https://www.nuee.nagoya-u.ac.jp/electronic/index.html#gp08",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E290",
+    "section": "other",
+    "visible": true,
+    "institution": "I096",
+    "unit": "L263",
+    "researchers": [
+      "R490"
+    ],
+    "url": "https://www.nara-wu.ac.jp/life/ccs/lics/study/lab/ken_matsumoto/index.html",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E291",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I097",
+    "unit": "L264",
+    "researchers": [
+      "R491",
+      "R492",
+      "R493"
+    ],
+    "url": "https://mswebs.naist.jp/LABs/pdslab/index-j.html",
+    "tags": [
+      "analog",
+      "sensor",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E292",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I097",
+    "unit": "L265",
+    "researchers": [
+      "R494",
+      "R495",
+      "R496",
+      "R497"
+    ],
+    "url": "https://sites.google.com/view/comp-arch-grp",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E293",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I097",
+    "unit": "L266",
+    "researchers": [
+      "R498",
+      "R499",
+      "R500"
+    ],
+    "url": "https://sites.google.com/view/dependablesyslab/",
+    "tags": [
+      "eda",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E294",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I097",
+    "unit": "L267",
+    "researchers": [
+      "R501",
+      "R502",
+      "R503"
+    ],
+    "url": "https://www.iselab.jp/",
+    "tags": [
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E295",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I097",
+    "unit": "L268",
+    "researchers": [
+      "R504"
+    ],
+    "url": "https://www.secure-systems-lab.jp/",
+    "tags": [
+      "digital",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E296",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I098",
+    "unit": "L269",
+    "researchers": [
+      "R505"
+    ],
+    "url": "https://www.eng.niigata-u.ac.jp/~takahasi/",
+    "tags": [
+      "eda"
+    ]
+  },
+  {
+    "id": "E297",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I099",
+    "unit": "L270",
+    "researchers": [
+      "R506"
+    ],
+    "url": "https://sites.google.com/view/hosokawalab/%E3%83%9B%E3%83%BC%E3%83%A0",
+    "tags": [
+      "eda",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E298",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I099",
+    "unit": "L271",
+    "researchers": [
+      "R507"
+    ],
+    "url": "http://nu-arai.sakura.ne.jp/lab/",
+    "tags": [
+      "digital",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E299",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I099",
+    "unit": "L272",
+    "researchers": [
+      "R508"
+    ],
+    "url": "http://mail.ecs.cst.nihon-u.ac.jp/~silicon/",
+    "tags": [
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E300",
+    "section": "other",
+    "visible": true,
+    "institution": "I099",
+    "unit": "L273",
+    "researchers": [
+      "R509"
+    ],
+    "url": "https://www.pme.cst.nihon-u.ac.jp/laboratory/saito/",
+    "tags": [
+      "analog",
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E301",
+    "section": "other",
+    "visible": true,
+    "institution": "I099",
+    "unit": "L274",
+    "researchers": [
+      "R510"
+    ],
+    "url": "https://www.pme.cst.nihon-u.ac.jp/laboratory/kobayashi/",
+    "tags": [
+      "power",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E302",
+    "section": "other",
+    "visible": true,
+    "institution": "I099",
+    "unit": "L275",
+    "researchers": [
+      "R511",
+      "R512"
+    ],
+    "url": "https://www.smart.ecs.cst.nihon-u.ac.jp/%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95%e3%83%bb%e7%a0%94%e7%a9%b6%e5%ae%a4/",
+    "tags": [
+      "analog",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E303",
+    "section": "other",
+    "visible": true,
+    "institution": "I100",
+    "unit": null,
+    "researchers": [
+      "R513"
+    ],
+    "url": "https://www.hi-tech.ac.jp/entry/personnel/fujioka-yoshichika",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E304",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I101",
+    "unit": "L276",
+    "researchers": [
+      "R514",
+      "R515"
+    ],
+    "url": "https://www.eng.u-hyogo.ac.jp/eecs/kanda/home.html",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E305",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I102",
+    "unit": "L277",
+    "researchers": [
+      "R516"
+    ],
+    "url": "https://www.hal.eit.hirosaki-u.ac.jp/",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E306",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I102",
+    "unit": "L278",
+    "researchers": [
+      "R517"
+    ],
+    "url": "https://www.eit.hirosaki-u.ac.jp/~kana/",
+    "tags": [
+      "analog",
+      "power",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E307",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I102",
+    "unit": "L279",
+    "researchers": [
+      "R518"
+    ],
+    "url": "https://home.hirosaki-u.ac.jp/hachiya-lab/",
+    "tags": [
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E308",
+    "section": "other",
+    "visible": true,
+    "institution": "I102",
+    "unit": null,
+    "researchers": [
+      "R519"
+    ],
+    "url": "https://hue2.jm.hirosaki-u.ac.jp/html/100000420_ja.html",
+    "tags": [
+      "analog",
+      "io_opt",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E309",
+    "section": "other",
+    "visible": true,
+    "institution": "I102",
+    "unit": null,
+    "researchers": [
+      "R520"
+    ],
+    "url": "https://www.eit.hirosaki-u.ac.jp/~ken/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E310",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I103",
+    "unit": "L280",
+    "researchers": [
+      "R521"
+    ],
+    "url": "http://integratedsys.web.fc2.com/",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E311",
+    "section": "other",
+    "visible": true,
+    "institution": "I103",
+    "unit": "L281",
+    "researchers": [
+      "R522"
+    ],
+    "url": "https://www.it-hiroshima.ac.jp/faculty/engineering/electrical/teacher/hosoya_kenichi.html",
+    "tags": [
+      "analog",
+      "rf",
+      "eda"
+    ]
+  },
+  {
+    "id": "E312",
+    "section": "other",
+    "visible": true,
+    "institution": "I103",
+    "unit": "L282",
+    "researchers": [
+      "R523"
+    ],
+    "url": "https://www.it-hiroshima.ac.jp/faculty/information/computer/teacher/kakiuchi_yosuke.html",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E313",
+    "section": "other",
+    "visible": true,
+    "institution": "I103",
+    "unit": "L283",
+    "researchers": [
+      "R524"
+    ],
+    "url": "https://www.it-hiroshima.ac.jp/faculty/information/computer/teacher/kioi_kazumasa.html",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E314",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I104",
+    "unit": "L284",
+    "researchers": [
+      "R525",
+      "R526",
+      "R527"
+    ],
+    "url": "https://www.cd.info.hiroshima-cu.ac.jp/",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E315",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I104",
+    "unit": "L285",
+    "researchers": [
+      "R528",
+      "R529",
+      "R530",
+      "R531",
+      "R532"
+    ],
+    "url": "http://www.ca.info.hiroshima-cu.ac.jp/top/doku.php?id=start",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E316",
+    "section": "other",
+    "visible": true,
+    "institution": "I104",
+    "unit": "L286",
+    "researchers": [
+      "R533",
+      "R534",
+      "R535"
+    ],
+    "url": "https://www.hiroshima-cu.ac.jp/department/sciences/info/",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E317",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I105",
+    "unit": "L287",
+    "researchers": [
+      "R536",
+      "R537",
+      "R538"
+    ],
+    "url": "https://www.thz.hiroshima-u.ac.jp/portal/",
+    "tags": [
+      "analog",
+      "rf",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E318",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I105",
+    "unit": "L288",
+    "researchers": [
+      "R539"
+    ],
+    "url": "https://www.dsl.hiroshima-u.ac.jp/",
+    "tags": [
+      "analog",
+      "sensor",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E319",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I105",
+    "unit": "L289",
+    "researchers": [
+      "R540",
+      "R541"
+    ],
+    "url": "https://sites.google.com/view/integrated-device-lab/home",
+    "tags": [
+      "analog",
+      "rf",
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E320",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I105",
+    "unit": "L290",
+    "researchers": [
+      "R542",
+      "R543"
+    ],
+    "url": "https://hiroshima-cs.github.io/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E321",
+    "section": "other",
+    "visible": true,
+    "institution": "I105",
+    "unit": "L291",
+    "researchers": [
+      "R544"
+    ],
+    "url": "https://www.guidebook.hiroshima-u.ac.jp/researchers/detail?r=1912",
+    "tags": [
+      "rf",
+      "io_opt",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E322",
+    "section": "other",
+    "visible": true,
+    "institution": "I105",
+    "unit": "L292",
+    "researchers": [
+      "R545",
+      "R546"
+    ],
+    "url": "https://www.hiroshima-u.ac.jp/eng/labs/dsp",
+    "tags": [
+      "power",
+      "digital",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E323",
+    "section": "other",
+    "visible": true,
+    "institution": "I105",
+    "unit": "L293",
+    "researchers": [
+      "R547"
+    ],
+    "url": "https://www.hiroshima-u.ac.jp/adse/staff/quantum-matter",
+    "tags": [
+      "analog",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E324",
+    "section": "other",
+    "visible": true,
+    "institution": "I105",
+    "unit": "L294",
+    "researchers": [
+      "R548"
+    ],
+    "url": "https://www.guidebook.hiroshima-u.ac.jp/researchers/detail?r=1472",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E325",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I106",
+    "unit": "L295",
+    "researchers": [
+      "R549",
+      "R550"
+    ],
+    "url": "https://sylph.fuis.u-fukui.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E326",
+    "section": "other",
+    "visible": true,
+    "institution": "I106",
+    "unit": "L296",
+    "researchers": [
+      "R551"
+    ],
+    "url": "https://www.eng.u-fukui.ac.jp/engineering/electronic_information/el/research/index.html",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E327",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I107",
+    "unit": "L297",
+    "researchers": [
+      "R552"
+    ],
+    "url": "http://www.fit.ac.jp/elec/lab/egutilab/index.html",
+    "tags": [
+      "analog",
+      "power"
+    ]
+  },
+  {
+    "id": "E328",
+    "section": "other",
+    "visible": true,
+    "institution": "I107",
+    "unit": "L298",
+    "researchers": [
+      "R553"
+    ],
+    "url": "https://researcherdb02.fit.ac.jp/html/100000152_ja.html",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E329",
+    "section": "other",
+    "visible": true,
+    "institution": "I107",
+    "unit": "L299",
+    "researchers": [
+      "R554"
+    ],
+    "url": "https://www.fit.ac.jp/susume/lab/lab22",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "E330",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I108",
+    "unit": "L300",
+    "researchers": [
+      "R555",
+      "R556"
+    ],
+    "url": "https://www.cis.fukuoka-u.ac.jp/~nakura/",
+    "tags": [
+      "analog",
+      "sensor",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E331",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I108",
+    "unit": "L301",
+    "researchers": [
+      "R557",
+      "R558"
+    ],
+    "url": "https://uarch.jimdofree.com/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E332",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I108",
+    "unit": "L302",
+    "researchers": [
+      "R559"
+    ],
+    "url": "https://sal.tl.fukuoka-u.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E333",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I108",
+    "unit": "L303",
+    "researchers": [
+      "R560",
+      "R561"
+    ],
+    "url": "https://www.cis.fukuoka-u.ac.jp/~suetsugu/KEN/index.htm",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E334",
+    "section": "other",
+    "visible": true,
+    "institution": "I109",
+    "unit": "L304",
+    "researchers": [
+      "R562"
+    ],
+    "url": "https://rdbv.fukuyama-u.ac.jp/view/iehSY/",
+    "tags": [
+      "analog",
+      "power"
+    ]
+  },
+  {
+    "id": "E335",
+    "section": "other",
+    "visible": true,
+    "institution": "I110",
+    "unit": null,
+    "researchers": [
+      "R563"
+    ],
+    "url": "https://www.nda.ac.jp/cc/applphys/PROFILE/matsugen.html",
+    "tags": [
+      "analog"
+    ]
+  },
+  {
+    "id": "E336",
+    "section": "other",
+    "visible": true,
+    "institution": "I110",
+    "unit": "L305",
+    "researchers": [
+      "R564",
+      "R565"
+    ],
+    "url": "https://www.nda.ac.jp/cs/%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E2%80%94%E3%82%BF%E5%B7%A5%E5%AD%A6%201f41ee20465e8037b00ff031616e2508.html",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E337",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I111",
+    "unit": "L306",
+    "researchers": [
+      "R566"
+    ],
+    "url": "https://yasudalab.ws.hosei.ac.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E338",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I111",
+    "unit": "L307",
+    "researchers": [
+      "R567"
+    ],
+    "url": "https://torikai-lab.ws.hosei.ac.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E339",
+    "section": "other",
+    "visible": true,
+    "institution": "I111",
+    "unit": "L308",
+    "researchers": [
+      "R568"
+    ],
+    "url": "https://cis.hosei.ac.jp/depts/cs/li/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E340",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I112",
+    "unit": "L309",
+    "researchers": [
+      "R569"
+    ],
+    "url": "https://www.jaist.ac.jp/is/labs/tanaka-lab/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E341",
+    "section": "other",
+    "visible": true,
+    "institution": "I112",
+    "unit": null,
+    "researchers": [
+      "R570"
+    ],
+    "url": "https://fp.jaist.ac.jp/public/Default2.aspx?id=790",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E342",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I113",
+    "unit": "L310",
+    "researchers": [
+      "R571",
+      "R572",
+      "R573",
+      "R574"
+    ],
+    "url": "https://lalsie.ist.hokudai.ac.jp/jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E343",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I113",
+    "unit": "L311",
+    "researchers": [
+      "R575",
+      "R576"
+    ],
+    "url": "https://sites.google.com/view/fedrciqe",
+    "tags": [
+      "analog",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E344",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I113",
+    "unit": "L312",
+    "researchers": [
+      "R577",
+      "R578"
+    ],
+    "url": "https://www.ist.hokudai.ac.jp/labo/photonics/",
+    "tags": [
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E345",
+    "section": "other",
+    "visible": true,
+    "institution": "I113",
+    "unit": "L313",
+    "researchers": [
+      "R579",
+      "R580"
+    ],
+    "url": "https://www.rciqe.hokudai.ac.jp/laboratory/functional-communication-devices-and-circuits/",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E346",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I114",
+    "unit": "L314",
+    "researchers": [
+      "R581",
+      "R582"
+    ],
+    "url": "http://www.arch.info.mie-u.ac.jp/index.cgi",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E347",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I114",
+    "unit": "L315",
+    "researchers": [
+      "R583",
+      "R584"
+    ],
+    "url": "https://ai-lab.info.mie-u.ac.jp/",
+    "tags": [
+      "analog",
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E348",
+    "section": "other",
+    "visible": true,
+    "institution": "I115",
+    "unit": "L316",
+    "researchers": [
+      "R585"
+    ],
+    "url": "https://srhumdb.miyazaki-u.ac.jp/html/432_ja.html",
+    "tags": [
+      "analog"
+    ]
+  },
+  {
+    "id": "E349",
+    "section": "other",
+    "visible": true,
+    "institution": "I116",
+    "unit": "L317",
+    "researchers": [
+      "R586"
+    ],
+    "url": "https://www.meijigakuin.ac.jp/academics/faculty/mathematical_informatics/teacher/wada.html",
+    "tags": [
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E350",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I117",
+    "unit": "L318",
+    "researchers": [
+      "R587"
+    ],
+    "url": "http://www.isc.meiji.ac.jp/~wadaken/",
+    "tags": [
+      "analog",
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E351",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I117",
+    "unit": "L319",
+    "researchers": [
+      "R588"
+    ],
+    "url": "http://www.isc.meiji.ac.jp/~tlab/",
+    "tags": [
+      "analog",
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E352",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I117",
+    "unit": "L320",
+    "researchers": [
+      "R589"
+    ],
+    "url": "https://computer-design.sakura.ne.jp/lab/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E353",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I117",
+    "unit": "L321",
+    "researchers": [
+      "R590"
+    ],
+    "url": "https://www.ca.cs.meiji.ac.jp/~tsutsumi/indexJ.html",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E354",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I117",
+    "unit": "L322",
+    "researchers": [
+      "R591"
+    ],
+    "url": "https://sites.google.com/view/hppcs-lab/%E3%83%9B%E3%83%BC%E3%83%A0",
+    "tags": [
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E355",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I118",
+    "unit": "L323",
+    "researchers": [
+      "R592",
+      "R593",
+      "R594"
+    ],
+    "url": "https://www1.meijo-u.ac.jp/~siaslabs/",
+    "tags": [
+      "power",
+      "digital",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E356",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I119",
+    "unit": "L324",
+    "researchers": [
+      "R595"
+    ],
+    "url": "https://ceyoko.yz.yamagata-u.ac.jp/",
+    "tags": [
+      "analog",
+      "rf",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E357",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I119",
+    "unit": "L325",
+    "researchers": [
+      "R596"
+    ],
+    "url": "https://harada-lab.yz.yamagata-u.ac.jp/",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E358",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I119",
+    "unit": "L326",
+    "researchers": [
+      "R597",
+      "R598",
+      "R599"
+    ],
+    "url": "https://tokitolabo.yz.yamagata-u.ac.jp/",
+    "tags": [
+      "analog",
+      "sensor",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E359",
+    "section": "other",
+    "visible": true,
+    "institution": "I119",
+    "unit": "L327",
+    "researchers": [
+      "R600"
+    ],
+    "url": "https://infoele.yz.yamagata-u.ac.jp/laboratory/information-intellect/labo-027/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E360",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I120",
+    "unit": "L328",
+    "researchers": [
+      "R601",
+      "R602",
+      "R603"
+    ],
+    "url": "https://ds.cc.yamaguchi-u.ac.jp/~cslab/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E361",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I121",
+    "unit": "L329",
+    "researchers": [
+      "R604"
+    ],
+    "url": "https://www.ccn.yamanashi.ac.jp/~takahides/",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E362",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I122",
+    "unit": "L330",
+    "researchers": [
+      "R605",
+      "R606",
+      "R607",
+      "R608",
+      "R609",
+      "R610"
+    ],
+    "url": "https://www.yoshilab.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E363",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I122",
+    "unit": "L331",
+    "researchers": [
+      "R611",
+      "R612"
+    ],
+    "url": "https://nashilab.ynu.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E364",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I123",
+    "unit": "L332",
+    "researchers": [
+      "R613",
+      "R614",
+      "R615",
+      "R616",
+      "R617",
+      "R618"
+    ],
+    "url": "https://www.r-ccs.riken.jp/research/labs/prt/index.html",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E365",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I123",
+    "unit": "L333",
+    "researchers": [
+      "R169",
+      "R619",
+      "R620",
+      "R621"
+    ],
+    "url": "https://www.r-ccs.riken.jp/research/labs/nghpart/index.html",
+    "tags": [
+      "power",
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E366",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I123",
+    "unit": "L334",
+    "researchers": [
+      "R622"
+    ],
+    "url": "https://www.riken.jp/research/labs/rsc/innov_light_src/ctrl_sys_inf/det_sys_dev/index.html",
+    "tags": [
+      "analog",
+      "digital",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E367",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L335",
+    "researchers": [
+      "R623"
+    ],
+    "url": "https://www-ja.tomiyama-lab.org/",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E368",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L336",
+    "researchers": [
+      "R624",
+      "R625"
+    ],
+    "url": "https://www.ritsumei.ac.jp/se/re/izumilab/",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E369",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L337",
+    "researchers": [
+      "R626"
+    ],
+    "url": "https://www.ritsumei.ac.jp/se/re/fujinolab/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E370",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L338",
+    "researchers": [
+      "R627"
+    ],
+    "url": "https://www.ritsumei.ac.jp/~kumaki/kumaki_hp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E371",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L339",
+    "researchers": [
+      "R628"
+    ],
+    "url": "https://www.ritsumei.ac.jp/~sokura/",
+    "tags": [
+      "analog",
+      "sensor",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E372",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L340",
+    "researchers": [
+      "R629"
+    ],
+    "url": "https://www.ritsumei.ac.jp/~tfujita/",
+    "tags": [
+      "analog",
+      "eda"
+    ]
+  },
+  {
+    "id": "E373",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L341",
+    "researchers": [
+      "R630"
+    ],
+    "url": "https://www.ritsumei.ac.jp/~a-tanaka/",
+    "tags": [
+      "analog",
+      "power",
+      "sensor"
+    ]
+  },
+  {
+    "id": "E374",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L342",
+    "researchers": [
+      "R631",
+      "R625"
+    ],
+    "url": "https://www.ihpc.se.ritsumei.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E375",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L343",
+    "researchers": [
+      "R632"
+    ],
+    "url": "https://www.ritsumei.ac.jp/~nosaka/",
+    "tags": [
+      "analog",
+      "rf"
+    ]
+  },
+  {
+    "id": "E376",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L344",
+    "researchers": [
+      "R633"
+    ],
+    "url": "https://www.ritsumei.ac.jp/~h-ochi/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E377",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I124",
+    "unit": "L345",
+    "researchers": [
+      "R634"
+    ],
+    "url": "https://www.ngc.is.ritsumei.ac.jp/",
+    "tags": [
+      "digital",
+      "eda"
+    ]
+  },
+  {
+    "id": "E378",
+    "section": "other",
+    "visible": true,
+    "institution": "I125",
+    "unit": "L346",
+    "researchers": [
+      "R635"
+    ],
+    "url": "https://ie.u-ryukyu.ac.jp/prospective/laboratory/",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E379",
+    "section": "other",
+    "visible": true,
+    "institution": "I125",
+    "unit": "L347",
+    "researchers": [
+      "R636"
+    ],
+    "url": "https://www.tec.u-ryukyu.ac.jp/2024/08/06/%E3%80%90r6-no-3%E3%80%91%E7%A0%94%E7%A9%B6%E7%B4%B9%E4%BB%8B%EF%BC%9A%E9%AB%98%E6%80%A7%E8%83%BD%E7%AE%97%E8%A1%93%E6%BC%94%E7%AE%97%E5%9B%9E%E8%B7%AF%E3%81%AE%E5%AE%9F%E8%A3%85%E3%81%A8%E6%80%A7/",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "E380",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I126",
+    "unit": "L348",
+    "researchers": [
+      "R637"
+    ],
+    "url": "http://mutsu21.elec.ryukoku.ac.jp/",
+    "tags": [
+      "analog",
+      "sensor",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E381",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I126",
+    "unit": "L349",
+    "researchers": [
+      "R638"
+    ],
+    "url": "https://wireless-tech-lab.com/",
+    "tags": [
+      "rf",
+      "power"
+    ]
+  },
+  {
+    "id": "E382",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L350",
+    "researchers": [
+      "R639",
+      "R640",
+      "R641",
+      "R642"
+    ],
+    "url": "http://www.togawa.cs.waseda.ac.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E383",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L351",
+    "researchers": [
+      "R643"
+    ],
+    "url": "https://islab.w.waseda.jp/",
+    "tags": [
+      "power",
+      "digital",
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E384",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L352",
+    "researchers": [
+      "R644"
+    ],
+    "url": "https://ipsys-lab.w.waseda.jp/",
+    "tags": [
+      "digital",
+      "ai_arch",
+      "eda"
+    ]
+  },
+  {
+    "id": "E385",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L353",
+    "researchers": [
+      "R645"
+    ],
+    "url": "http://www.apal.cs.waseda.ac.jp/",
+    "tags": [
+      "ai_arch",
+      "hw_sec"
+    ]
+  },
+  {
+    "id": "E386",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L354",
+    "researchers": [
+      "R646"
+    ],
+    "url": "https://www.kasahara.cs.waseda.ac.jp/index.html.ja",
+    "tags": [
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E387",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L355",
+    "researchers": [
+      "R647"
+    ],
+    "url": "https://tanzawa-lab.w.waseda.jp/",
+    "tags": [
+      "analog",
+      "power",
+      "digital"
+    ]
+  },
+  {
+    "id": "E388",
+    "section": "lab_site",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L356",
+    "researchers": [
+      "R648"
+    ],
+    "url": "https://sem-ikenaga.w.waseda.jp/pageJa.htm",
+    "tags": [
+      "digital",
+      "ai_arch"
+    ]
+  },
+  {
+    "id": "E389",
+    "section": "other",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L357",
+    "researchers": [
+      "R649"
+    ],
+    "url": "https://www.waseda.jp/fsci/gips/other/2015/07/16/395/",
+    "tags": [
+      "analog",
+      "rf"
+    ]
+  },
+  {
+    "id": "E390",
+    "section": "other",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L358",
+    "researchers": [
+      "R650"
+    ],
+    "url": "https://www.waseda.jp/fsci/gips/other/2015/07/16/377/",
+    "tags": [
+      "digital",
+      "eda",
+      "test_rel"
+    ]
+  },
+  {
+    "id": "E391",
+    "section": "other",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L359",
+    "researchers": [
+      "R651"
+    ],
+    "url": "https://www.waseda.jp/fsci/gips/other/2016/03/28/5626/",
+    "tags": [
+      "rf",
+      "io_opt"
+    ]
+  },
+  {
+    "id": "E392",
+    "section": "other",
+    "visible": true,
+    "institution": "I127",
+    "unit": "L360",
+    "researchers": [
+      "R652"
+    ],
+    "url": "https://www.waseda.jp/fsci/gips/other/2020/03/25/15361/",
+    "tags": [
+      "sensor"
+    ]
+  }
+]

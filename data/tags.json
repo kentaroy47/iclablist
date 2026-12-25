@@ -1,0 +1,42 @@
+{
+  "analog": {
+    "label": "アナログ・MS",
+    "description": "ADC/DAC、PLL、オペアンプ、フィルタ、アナログフロントエンド等のアナログ・ミックスドシグナル集積回路"
+  },
+  "rf": {
+    "label": "RF・ミリ波",
+    "description": "RFIC、ミリ波・テラヘルツ無線トランシーバ、フェーズドアレイ、高周波発振器・PA等の無線集積回路"
+  },
+  "power": {
+    "label": "電源・PMIC",
+    "description": "DC-DCコンバータ、LDO、電源管理IC（PMIC）、エネルギーハーベスティング、ゲートドライバ・パワーIC制御"
+  },
+  "digital": {
+    "label": "デジタル・メモリ",
+    "description": "高速・低消費電力デジタルLSI、SRAM・不揮発性メモリ回路、非同期式回路、極低温CMOS回路等"
+  },
+  "sensor": {
+    "label": "センサ・イメージング",
+    "description": "CMOSイメージセンサ、SPAD/ToF/LiDAR、MEMS・バイオ・生体・環境センシング集積回路"
+  },
+  "ai_arch": {
+    "label": "AI・計算機チップ",
+    "description": "AIアクセラレータ、CIM（インメモリ計算）、イジング・脳型チップ、プロセッサ・SoC・FPGA設計"
+  },
+  "io_opt": {
+    "label": "高速I/O・光電融合",
+    "description": "SerDes等の高速インターフェース、チップレット・3D積層・無線結合回路、光電融合・光電子集積回路"
+  },
+  "eda": {
+    "label": "EDA・設計自動化",
+    "description": "高位・論理合成、配置配線・物理設計、回路シミュレーション・モデリング、形式検証、AI援用設計"
+  },
+  "test_rel": {
+    "label": "テスト・信頼性",
+    "description": "LSIテスト・故障診断・DFT、ソフトエラー・耐放射線、経年劣化対策、電源ノイズ・EMC解析"
+  },
+  "hw_sec": {
+    "label": "ハードウェアセキュリティ",
+    "description": "暗号LSI、サイドチャネル・フォールト攻撃対策、PUF、ハードウェアトロイ対策・セキュアチップ"
+  }
+}
