@@ -4,6 +4,7 @@
 
 - `institutions.json`：機関IDと機関名。
 - `institution_readings.json`：同じ機関IDに対応する読み（ひらがな）。新規機関を追加する際は必ず両方を更新する。正式名称の読みで並べ、「公立」「国立」などから始まる名称もそのまま扱う。読みは表示には使わない。
+- `institution_meta.json`：同じ機関IDに対応する所在地（都道府県）・地域・機関区分（国立／公立／私立／研究機関）。GitHub Pages の地域・区分フィルタおよび統計ビューに使用する。新規機関を追加する際は必ず併せて更新する。
 - `labs.json`：研究室・拠点・学科等のIDと名称、所属機関。個人のみの項目では `unit` は `null`。
 - `researchers.json`：敬称と前後空白を除いた氏名。本人確認済みの重複所属は同じIDを使用する。同名の名寄せには暫定的なものもあるため、同姓同名の別人と確認した場合はIDを分割する。
 - `tags.json`：研究分野タグの定義（タグID、表示ラベル、説明文）。JSON内のキー順が表示順・集計表順となる。
@@ -20,6 +21,7 @@ README は機関名の読み（五十音順）でグループ化し、同一機�
 ```sh
 python3 scripts/render.py --write
 python3 scripts/render.py
+python3 scripts/build_site.py
 python3 -m unittest discover -s scripts -p 'test_*.py'
 ```
 

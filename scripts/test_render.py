@@ -2,12 +2,14 @@
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
+import json
 import re
 import shutil
 import tempfile
 import unittest
 from unittest.mock import patch
 
+import build_site
 import render
 
 
@@ -115,6 +117,39 @@ class MetadataTests(unittest.TestCase):
                 self.assertIn('最終更新日：2026-12-26'.encode(), next_readme)
                 self.assertNotEqual((data / 'README.metadata.json').read_bytes(), first_meta)
                 self.assertEqual(render.render(), next_readme)
+
+
+class SiteBuildTests(unittest.TestCase):
+    def test_site_payload_matches_directory(self):
+        schools, readings, labs, people, tags_def, entries = map(
+            render.read, ['institutions', 'institution_readings', 'labs',
+                          'researchers', 'tags', 'entries']
+        )
+        visible = [row for row in entries if row['visible']]
+        payload = build_site.build_payload()
+        g = payload['generated']
+
+        self.assertEqual(g['entry_count'], len(visible))
+        self.assertEqual(g['institution_count'], len({row['institution'] for row in visible}))
+        self.assertEqual(
+            g['researcher_count'],
+            len({r for row in visible for r in render.named_researchers(row)}),
+        )
+        self.assertEqual(len(payload['entries']), len(visible))
+        self.assertEqual([t['id'] for t in payload['tags']], list(tags_def.keys()))
+
+    def test_build_site_outputs_static_bundle(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / 'site'
+            build_site.build_site(out)
+            for name in ('index.html', 'style.css', 'app.js', 'data.json', '.nojekyll'):
+                self.assertTrue((out / name).is_file(), f'missing {name}')
+            parsed = json.loads((out / 'data.json').read_text(encoding='utf-8'))
+            self.assertGreater(len(parsed['entries']), 0)
+
+    def test_missing_institution_meta_is_error(self):
+        with self.assertRaisesRegex(ValueError, 'missing='):
+            build_site.validate_institution_meta({'I001': '大学'}, {})
 
 
 if __name__ == '__main__':

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>日本の集積回路研究室リスト | iclablist</title>
+  <meta name="description" content="国内の大学・大学院・研究機関で集積回路設計（アナログ・RF・電源・デジタル・センサ・高速I/O）、AI・計算機チップ、EDA、テスト・信頼性、ハードウェアセキュリティを研究する研究室一覧。タグ・地域・キーワードで横断検索できます。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%232563eb'/%3E%3Crect x='11' y='11' width='10' height='10' rx='1.5' fill='%23ffffff' fill-opacity='0.22' stroke='%23ffffff' stroke-width='1.5'/%3E%3Cpath d='M11 2v5M16 2v5M21 2v5M11 25v5M16 25v5M21 25v5M2 11h5M2 16h5M2 21h5M25 11h5M25 16h5M25 21h5' stroke='%232563eb' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-row">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+              <rect x="7" y="7" width="18" height="18" rx="3" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2"/>
+              <rect x="11.5" y="11.5" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M11 2.5v4.5M16 2.5v4.5M21 2.5v4.5M11 25v4.5M16 25v4.5M21 25v4.5M2.5 11H7M2.5 16H7M2.5 21H7M25 11h4.5M25 16h4.5M25 21h4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <div>
+            <h1>日本の集積回路研究室リスト</h1>
+            <p class="subtitle">国内の大学・大学院・研究機関における IC・LSI・VLSI・EDA・AIチップ研究室ディレクトリ</p>
+          </div>
+        </div>
+        <nav class="header-actions" aria-label="サイト操作">
+          <button type="button" id="btn-fav-shortcut" class="btn btn-ghost" title="お気に入り登録した研究室のみ表示">
+            <span class="star-icon" aria-hidden="true">★</span>
+            <span>お気に入り</span>
+            <span id="fav-badge" class="count-pill">0</span>
+          </button>
+          <button type="button" id="btn-criteria" class="btn btn-ghost">掲載基準・関連学会</button>
+          <button type="button" id="btn-theme" class="btn btn-icon" aria-label="配色テーマを切り替え" title="ライト／ダーク切替">
+            <span id="theme-icon" aria-hidden="true">☾</span>
+          </button>
+          <a class="btn btn-ghost" href="https://github.com/kentaroy47/iclablist" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn btn-primary" href="https://github.com/kentaroy47/iclablist/issues/new" target="_blank" rel="noopener noreferrer">追加・修正依頼</a>
+        </nav>
+      </div>
+
+      <div class="kpi-strip" id="kpi-strip" aria-live="polite">
+        <span class="kpi-item"><strong id="kpi-insts">-</strong> 機関</span>
+        <span class="kpi-sep" aria-hidden="true">/</span>
+        <span class="kpi-item"><strong id="kpi-entries">-</strong> 掲載項目</span>
+        <span class="kpi-sep" aria-hidden="true">/</span>
+        <span class="kpi-item"><strong id="kpi-people">-</strong> 教員（重複除外）</span>
+        <span class="kpi-sep" aria-hidden="true">/</span>
+        <span class="kpi-item kpi-muted">最終更新：<span id="kpi-updated">-</span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="filter-panel" aria-label="検索・絞り込み">
+      <div class="search-row">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="6.2" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M13.8 13.8L17.5 17.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="大学名・ひらがな読み・研究室名・教員名・都道府県で検索（スペース区切りAND対応）"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="キーワード検索"
+          >
+          <kbd class="shortcut-hint" aria-hidden="true">/</kbd>
+          <button type="button" id="btn-clear-search" class="clear-search hidden" aria-label="検索語をクリア">×</button>
+        </div>
+        <button type="button" id="btn-reset-all" class="btn btn-subtle hidden">条件をすべて解除</button>
+      </div>
+
+      <div class="tag-section">
+        <div class="tag-section-header">
+          <span class="filter-label">研究分野タグ</span>
+          <div class="tag-mode-controls">
+            <div class="segmented" role="group" aria-label="複数タグの絞り込み条件">
+              <button type="button" class="seg-btn active" data-tag-mode="or" aria-pressed="true" title="選択したタグのいずれかに一致">OR（いずれか）</button>
+              <button type="button" class="seg-btn" data-tag-mode="and" aria-pressed="false" title="選択したタグすべてに一致">AND（すべて）</button>
+            </div>
+            <button type="button" id="btn-clear-tags" class="link-btn hidden">タグ解除</button>
+          </div>
+        </div>
+        <div id="tag-chips" class="tag-chips" role="group" aria-label="研究分野タグで絞り込み"></div>
+      </div>
+
+      <div class="secondary-filters">
+        <div class="filter-group">
+          <span class="filter-label">地域</span>
+          <div id="region-chips" class="mini-chips" role="group" aria-label="地域で絞り込み"></div>
+        </div>
+
+        <div class="filter-group filter-selects">
+          <label class="select-wrap">
+            <span class="filter-label">機関区分</span>
+            <select id="category-select">
+              <option value="all">すべて</option>
+            </select>
+          </label>
+          <label class="select-wrap">
+            <span class="filter-label">都道府県</span>
+            <select id="pref-select">
+              <option value="all">すべて</option>
+            </select>
+          </label>
+          <label class="select-wrap">
+            <span class="filter-label">サイト種別</span>
+            <select id="section-select">
+              <option value="all">すべて</option>
+              <option value="lab_site">独自研究室サイトのみ</option>
+              <option value="other">教員紹介等のみ</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="表示切替とエクスポート">
+      <div class="toolbar-left">
+        <div class="result-summary" id="result-summary" aria-live="polite">読み込み中...</div>
+        <div id="active-filters" class="active-filters"></div>
+      </div>
+      <div class="toolbar-right">
+        <div class="segmented view-switcher" role="tablist" aria-label="表示形式">
+          <button type="button" role="tab" class="seg-btn active" data-view="grouped" aria-selected="true">五十音順</button>
+          <button type="button" role="tab" class="seg-btn" data-view="cards" aria-selected="false">カード一覧</button>
+          <button type="button" role="tab" class="seg-btn" data-view="stats" aria-selected="false">統計・マップ</button>
+        </div>
+        <label id="sort-wrap" class="sort-wrap hidden">
+          <span class="sr-only">並び替え</span>
+          <select id="sort-select" aria-label="カードの並び替え">
+            <option value="gojuon">機関五十音順</option>
+            <option value="tag_match">タグ一致数順</option>
+            <option value="researchers">掲載教員数順</option>
+            <option value="lab_first">独自サイト優先</option>
+          </select>
+        </label>
+        <div class="export-actions">
+          <button type="button" id="btn-share-url" class="btn btn-ghost btn-sm" title="現在の絞り込み条件URLをコピー">URLコピー</button>
+          <button type="button" id="btn-copy-md" class="btn btn-ghost btn-sm" title="表示中の研究室をMarkdown形式でコピー">MDコピー</button>
+          <button type="button" id="btn-export-csv" class="btn btn-ghost btn-sm" title="表示中の研究室をCSVダウンロード">CSV出力</button>
+        </div>
+      </div>
+    </section>
+
+    <nav id="kana-jump" class="kana-jump" aria-label="五十音インデックス"></nav>
+
+    <section id="content-area" class="content-area" aria-live="polite">
+      <div class="loading-state">データを読み込んでいます...</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        データソース：<a href="https://github.com/kentaroy47/iclablist" target="_blank" rel="noopener noreferrer">kentaroy47/iclablist</a>（<a href="https://github.com/akirakanaoka/seclablist" target="_blank" rel="noopener noreferrer">akirakanaoka/seclablist</a> の構成・検証方式を参考に構築）
+      </p>
+      <p class="footer-note">
+        掲載は学生の募集や研究指導の受入を保証するものではありません。進学・配属検討時は各大学の最新案内をご確認ください。
+      </p>
+    </div>
+  </footer>
+
+  <dialog id="criteria-dialog" class="modal" aria-labelledby="criteria-title">
+    <div class="modal-header">
+      <h2 id="criteria-title">掲載基準・分野タグ・関連学会</h2>
+      <button type="button" id="btn-close-criteria" class="btn btn-icon" aria-label="閉じる">×</button>
+    </div>
+    <div class="modal-body">
+      <h3>掲載基準</h3>
+      <p>教員本人や研究室が、大学の教員紹介や研究室のWebページなどで以下のいずれかに関する研究テーマを掲げていれば、複数のテーマのうちの一つでも掲載します。学会での発表や論文の共著だけでは判断しません。</p>
+      <ul>
+        <li><strong>集積回路設計全般</strong>：アナログ・ミックスドシグナル回路、RF・ミリ波・テラヘルツ回路、電源管理IC（PMIC）・エネルギーハーベスティング回路、デジタルLSI・メモリ回路、イメージセンサ・バイオ/MEMSセンシングLSI、高速I/O・チップレット・光電融合回路など</li>
+        <li><strong>AI・計算機チップ／FPGA設計</strong>：AIアクセラレータ、インメモリ計算（CIM）、イジング・ニューロモーフィックチップ、プロセッサ・SoC・リコンフィギュラブル（FPGA）ハードウェア設計など</li>
+        <li><strong>EDA・設計自動化／テスト・信頼性／ハードウェアセキュリティ</strong>：論理・高位合成、配置配線・物理設計、シミュレーション・形式検証、LSIテスト・故障診断・耐放射線・EMC解析、暗号回路・PUF・サイドチャネル対策など</li>
+      </ul>
+      <p>半導体材料・プロセス・デバイス物理のみ、またはパワーエレクトロニクス電力変換器・モータドライブ・受動アンテナ・光導波路専業で、集積回路設計・EDA・チップ実装・テスト等のテーマを明示していない研究室は対象外としています。</p>
+      <p>センター所属の教員や特任教員も同一基準で掲載し、客員の研究員・教員および名誉教授は氏名の掲載対象外としています。</p>
+
+      <h3>分野タグの目安</h3>
+      <div id="criteria-tag-table"></div>
+
+      <h3>関連学会・検索リンク</h3>
+      <ul class="society-links">
+        <li><a href="https://researchmap.jp/researchers?research_interests%5Bkeyword%5D=%E9%9B%86%E7%A9%8D%E5%9B%9E%E8%B7%AF" target="_blank" rel="noopener noreferrer">ResearchMap「集積回路」研究者検索</a></li>
+        <li><a href="https://researchmap.jp/researchers?research_interests%5Bkeyword%5D=LSI" target="_blank" rel="noopener noreferrer">ResearchMap「LSI」研究者検索</a></li>
+        <li><a href="https://www.ieice.org/es/icd/" target="_blank" rel="noopener noreferrer">電子情報通信学会 集積回路研究専門委員会（ICD）</a></li>
+        <li><a href="https://www.ieice.org/~vld/" target="_blank" rel="noopener noreferrer">電子情報通信学会 VLSI設計技術研究専門委員会（VLD）</a></li>
+        <li><a href="https://www.sig-sldm.org/" target="_blank" rel="noopener noreferrer">情報処理学会 システムとLSIの設計技術研究会（SLDM）</a></li>
+        <li><a href="https://ieej-ect.org/" target="_blank" rel="noopener noreferrer">電気学会 電子回路技術委員会（ECT）</a></li>
+        <li><a href="https://www.ieee-jp.org/section/tokyo/chapter/SSC-37/" target="_blank" rel="noopener noreferrer">IEEE Solid-State Circuits Society Japan Chapter</a></li>
+        <li><a href="https://www.ieee-jp.org/section/kansai/chapter/sscs/" target="_blank" rel="noopener noreferrer">IEEE Solid-State Circuits Society Kansai Chapter</a></li>
+      </ul>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
